@@ -58,20 +58,20 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "py_pobox",
-      "name": "红果短剧（pobox可预约下一季）",
+      "key": "py_dd5efac5",
+      "name": "动漫共和国",
       "type": 3,
-      "api": "http://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%EF%BC%88pobox%E5%8F%AF%E9%A2%84%E7%BA%A6%E4%B8%8B%E4%B8%80%E5%AD%A3%EF%BC%89.py",
+      "api": "http://movie.66608880.xyz/tvbox/py/%E5%8A%A8%E6%BC%AB%E5%85%B1%E5%92%8C%E5%9B%BD.py",
       "searchable": 1,
       "quickSearch": 1,
       "ext": "",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "py_dd5efac5",
-      "name": "动漫共和国",
+      "key": "py_bde06c8a",
+      "name": "红果短剧",
       "type": 3,
-      "api": "http://movie.66608880.xyz/tvbox/py/%E5%8A%A8%E6%BC%AB%E5%85%B1%E5%92%8C%E5%9B%BD.py",
+      "api": "http://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
       "searchable": 1,
       "quickSearch": 1,
       "ext": "",
