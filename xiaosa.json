@@ -563,6 +563,28 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
+      "key": "七味",
+      "name": "七味 • 4K",
+      "type": 3,
+      "api": "csp_Qiwei",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://www.pkmp4.xyz",
+          "www.pcmp4.com",
+          "www.qwnull.com",
+          "www.qnnull.com",
+          "www.qnhot.com",
+          "www.qnmp4.com",
+          "www.pkmp4.xyz"
+        ]
+      },
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
+    },
+    {
       "key": "搬运",
       "name": "搬运 • 4K",
       "type": 3,
