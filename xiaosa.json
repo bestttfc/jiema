@@ -510,6 +510,25 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
+      "key": "八零",
+      "name": "八零 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://woog.nxog.eu.org",
+          "https://ogkk.nxog.eu.org",
+          "https://woog.430520.xyz"
+        ]
+      },
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
+    },
+    {
       "key": "虎斑",
       "name": "虎斑 • 4K",
       "type": 3,
@@ -568,19 +587,27 @@
       "type": 3,
       "api": "csp_Qiwei",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "quickSearch": 0,
       "ext": {
         "site": [
-          "https://www.pkmp4.xyz",
-          "www.pcmp4.com",
-          "www.qwnull.com",
-          "www.qnnull.com",
-          "www.qnhot.com",
-          "www.qnmp4.com",
-          "www.pkmp4.xyz"
+          "https://www.75avi.com",
+          "https://www.75mkv.com",
+          "https://www.75dvd.com",
+          "https://www.75film.com",
+          "https://www.75dyw.com"
         ]
       },
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
+    },
+    {
+      "key": "立播",
+      "name": "立播 • 4K",
+      "type": 3,
+      "api": "csp_Libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "https://www.libvio.to",
       "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
@@ -591,7 +618,6 @@
       "api": "csp_BanYunDao",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
@@ -602,7 +628,6 @@
       "api": "csp_4KZhinan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://4kzn.cc"
@@ -618,7 +643,6 @@
       "api": "csp_4KZhinan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://4kxc.com"
@@ -634,7 +658,6 @@
       "api": "csp_HDmoli",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://www.hdmoli.me",
@@ -651,7 +674,6 @@
       "api": "csp_AiPan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
@@ -662,7 +684,6 @@
       "api": "csp_Yidong4K",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
