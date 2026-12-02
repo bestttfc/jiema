@@ -21,13 +21,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "ytjh_py",
-      "name": "影探聚合",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/2lnOh5/ytjh.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
       "key": "yingtan_py",
       "name": "影探视频",
       "type": 3,
@@ -67,6 +60,27 @@
       "name": "秒看视频",
       "type": 3,
       "api": "https://gitee.com/zdrnko/aa/raw/master/py/miaokan.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "gulu_py",
+      "name": "咕噜视频",
+      "type": 3,
+      "api": "https://gitee.com/zdrnko/aa/raw/master/py/gulu.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "juzi_py",
+      "name": "橘汁视频",
+      "type": 3,
+      "api": "https://gitee.com/zdrnko/aa/raw/master/py/juzi.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "hetun_py",
+      "name": "河豚视频",
+      "type": 3,
+      "api": "https://gitee.com/zdrnko/aa/raw/master/py/hetun.py",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -128,46 +142,6 @@
       "name": "埋堆堆粤剧",
       "type": 3,
       "api": "https://gitee.com/zdrnko/aa/raw/master/py/mddcloud.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "qiyiguo_cms",
-      "name": "奇异果视频",
-      "type": 0,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "changeable": 1,
-      "playurl": "json:https://www.iqiyizyjx.com/?url=",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "wllive_py",
-      "name": "网络Live",
-      "type": 3,
-      "api": "https://gitee.com/zdrnko/aa/raw/master/py/wllive.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "bililive_py",
-      "name": "哔哩Live",
-      "type": 3,
-      "api": "https://gitee.com/zdrnko/aa/raw/master/py/bililive.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "dylive_py",
-      "name": "抖音Live",
-      "type": 3,
-      "api": "https://gitee.com/zdrnko/aa/raw/master/py/dylive.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "kglive",
-      "name": "酷狗Live",
-      "type": 4,
-      "api": "http://nm.4688888.xyz/vod/kg/kglive.php/provide/vod/",
-      "searchable": 1,
-      "changeable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -250,6 +224,36 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "wllive_py",
+      "name": "网络Live",
+      "type": 3,
+      "api": "https://gitee.com/zdrnko/aa/raw/master/py/wllive.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "bililive_py",
+      "name": "哔哩Live",
+      "type": 3,
+      "api": "https://gitee.com/zdrnko/aa/raw/master/py/bililive.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "dylive_py",
+      "name": "抖音Live",
+      "type": 3,
+      "api": "https://gitee.com/zdrnko/aa/raw/master/py/dylive.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "kglive",
+      "name": "酷狗Live",
+      "type": 4,
+      "api": "http://nm.4688888.xyz/vod/kg/kglive.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "juese_py",
       "name": "绝色🔞禁",
       "type": 3,
@@ -283,14 +287,24 @@
       "ua": "okhttp/3.15"
     },
     {
-      "name": "完盒源",
+      "name": "蝴蝶源",
       "type": 0,
-      "url": "https://app.tgyes.eu.org/111.txt?token=tvbox2026"
+      "url": "https://lytvs.top/py/alive.m3u",
+      "ua": "okhttp/5.3.2"
     },
     {
-      "name": "苹果源",
-      "type": 1,
-      "url": "https://gh-proxy.org/github.com/cxelva/xpg/raw/main/zb.txt"
+      "name": "岗奥台",
+      "type": 0,
+      "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
+      "ua": "okhttp/5.3.2"
+    },
+    {
+      "name": "SMT源",
+      "url": "https://mpimg.cn/preview.php?hash=d6a5cdc279779baabd7380b35ebbcd02",
+      "playerType": 3,
+      "playerUserAgent": "qukan",
+      "type": 0,
+      "ua": "okhttp/3.15"
     }
   ],
   "parses": [
