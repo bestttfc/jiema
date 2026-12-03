@@ -124,17 +124,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "wyt",
-      "name": "叹映┃cms",
-      "type": 3,
-      "api": "https://wy.wya6.cn/dljx/AppYsV2.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://cms.lyyytv.cn/api.php/app/",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
       "key": "WuyiPs",
       "name": "大鱼┃盘搜",
       "type": 3,
@@ -281,7 +270,7 @@
       "api": "csp_WoNiu",
       "searchable": 1,
       "changeable": 1,
-      "ext": "AVpZlQgLcwAkiGGg38K192h/d3I8kYrjXdMjTPw/libU2ev4bmWGaBHg6fwWIzzyUC5sNweJY80+5TntmvyrAC8=",
+      "ext": "AcAXeRfR+Ks6IoOLkj/Alzur4Jk7PavvpYYW/IEM/5hxc3Vo2ulK66DmHJO05XXMwWFFMtXPVI8FO2qmjUBvATo=",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
