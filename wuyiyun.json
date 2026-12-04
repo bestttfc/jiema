@@ -37,6 +37,8 @@
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
+      "filterable": 1,
+      "ext": "AU3M1Qye42i25KxUIPsH/v2UDvjGLpzd9LdCusbfJqI98GeLouOOJGWCwrSrpY2Ri1MgnLVTQ6g918it+LFwfmwnWYBc2uUdt1Ueg1xwIYmdFK2xJuJ9f7P53yk4RYmHOA==",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -201,12 +203,13 @@
       "searchable": 1,
       "ext": {
         "site": [
-          "https://sidhub.cc",
+          "https://seedog.cc",
           "https://seeduck.cc",
-          "https://hubdog.cc",
-          "http://104.243.25.80"
+          "https://hubdog.cc"
         ]
       },
+      "timeout": 60,
+      "quickSearch": 0,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -270,7 +273,7 @@
       "api": "csp_WoNiu",
       "searchable": 1,
       "changeable": 1,
-      "ext": "AQAKEW+BHadMfqjX61ETP7sJzp5nnnbVIRObne4DsthfTdQ0dj43z+6GHHjFbemH0m9BzJIQ4dqCEKkXYYFPik4=",
+      "ext": "AeN9iuCze2m0SpKO8//Xtxe0hH8t0GO4jlndb/YslZLyGDZuFc35pQ4SG6wATELXGNAsiS10vUQ9IBBVrnvcuIU=",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -497,24 +500,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "种子",
-      "name": "种子 • 4K",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "searchable": 1,
-      "quickSearch": 0,
-      "ext": {
-        "site": [
-          "https://sidhub.cc",
-          "https://seeduck.cc",
-          "https://hubdog.cc",
-          "http://104.243.25.80"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
       "key": "Jike",
       "name": "即刻┃4K",
       "type": 3,
@@ -587,14 +572,49 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
+      "key": "cy_fourkmp",
+      "name": "AV┃影视",
+      "type": 3,
+      "api": "csp_FourKMP",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
       "key": "Yimi",
-      "name": "咕噜噜",
+      "name": "咕噜┃影视",
       "type": 3,
       "api": "csp_Gulu",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "",
+      "ext": "AVATASQAVvdYexNs3U8EBgH5BneWA2mgHoRTS1qHZrxR7frE5oNVsyci6a9DURNHeqKbGIkWrsxiMY9gFi5QJBtBsMa9ZkpxhXzVg2BCpP0fIpQLCfyLZa4+nOxqN8KpWw==",
+      "group": "影视",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "HuaYi",
+      "name": "华谊┃影视",
+      "type": 3,
+      "api": "csp_AppSourceBridge",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "Ad7fxgNjUagmgJDqqDUQoElWd4qsTh/6IPfN0jFiHqR054qar33SS8RsG4/Q94mj/mFmUStxGSF+pUr5NYIegU1VbIiVyj2qhHGgG+wQwRD8",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "cy_hetun",
+      "name": "河豚┃影视",
+      "type": 3,
+      "api": "csp_AppEy",
+      "group": "4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "Adjym4MiG1utCYDL5XySLxdTm8s7owW4iWVNk4584bCYmK0iu/EPqzr2oCvGeEvNcfHhVLahZbVpb3zGZgvlvf78stpDuB9nPc3Unhxyf3I61SvHqBY5m0/9yscslRUELIBFr7GKSg7mxxk5iP/lwysfRCkGBHWAQwy9bG8Bp47DzlIdj7k7GIarAoQqIoBZqfWso7SpZ9DmHsfNHxXx0r3EFUhSPxzZVfvNLwNruYka459Yr8ZmtwT+bZerqX85ClFvhRkZr2KpTYExSOZDYD+rogJu3eyaHWnKTrCcyxzsiwuVz4GgOyOo/BadYJShDJ0FWS0TKRlJDQPhpZqu1ZP/SwcayWvqaDr5LQsqyLCzcDl5x1wvgZzgntHpXiDqjXuMswE5JfuktHyvIwlWBX+R/8gERAjZ478bMNy5Wfeyr41Uc98ntx+mP53S9nVs7VripO+YtqsQPjBZLyl/9RSOeNZnb/UYOZZMWkgZ/n3JJptGYVQjzC9lznV7UT+KcZvF+TN69lOMz+OcMfwkJIxyhCPsVHSVYJDtcYe3UgMQ1gvUdJfiPJvXt3oi7GKy0Yepofzx6HEiNHQ7UdLnN+XvtVw/eZT2/Vo4OVExMphaNt5UtjM6R7PPEQbWcJonEkdzl34Fiyj1MeoDFLYoMwbTZoSiZVDWXBiA4N+8KTclBByIjp876/CbdaGErTntKSaCjeCB9pGjlvm62ex/M4LMy5F1v0qp5Fl1HYqEKLC2",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -618,16 +638,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "云播4K",
-      "name": "云播片",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "https://yc.wya6.cn/zhwj/py/云播4K.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
       "key": "AppV7_Fz",
       "name": "小竹┃秒播",
       "type": 3,
@@ -636,17 +646,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AYm0cX/qUd99Wb7fIKj+0Db+5DNLW1y6qwa1cv/gYw64VNjKfj1iBFi/zu5ykwYs0fvGwB6h1o4oV4r7L+tiYuxBGSlKSM25z6qrj5ylZgP0zdVQvQ/ktP/0RRydHVEDpw==",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
-      "key": "AppV7_Zjdr",
-      "name": "追影┃秒播",
-      "type": 3,
-      "api": "csp_AppV7",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AQm3UJYPO/bKYGK2RUx9Ojn9QNL+66i8eYi4qMmkHTcGXhosWiRT2NDHWIWfI4FmVm6OBvZG7AM4kp2oU0sCPCgk/CxR3f8t6ddy+1YQmM5HHDkR2SolPNMN7yBR6Rk/1Q==",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -694,17 +693,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "AppV7_Zy",
-      "name": "追映┃秒播",
-      "type": 3,
-      "api": "csp_AppV7",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "ASU2zwbug33S2kdzgPSOPEdCF8s3xcz+/xxcoI01hbwSfEMNwCF7GmtN+CJnQ1u779iFjaJpDIlky8ABsZipA162Qz6mOkN5NQmNXfV19xb9gXkvj7uKCxWcRukzju28Aw==",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
       "key": "AppV7_Xnm",
       "name": "柠萌┃秒播",
       "type": 3,
@@ -749,6 +737,41 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
+      "key": "AppV7_Zy",
+      "name": "追影┃秒播",
+      "type": 3,
+      "api": "csp_AppV7",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "ASU2zwbug33S2kdzgPSOPEdCF8s3xcz+/xxcoI01hbwSfEMNwCF7GmtN+CJnQ1u779iFjaJpDIlky8ABsZipA162Qz6mOkN5NQmNXfV19xb9gXkvj7uKCxWcRukzju28Aw==",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "AppV7_Zjdr",
+      "name": "追映┃秒播",
+      "type": 3,
+      "api": "csp_AppV7",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "AQm3UJYPO/bKYGK2RUx9Ojn9QNL+66i8eYi4qMmkHTcGXhosWiRT2NDHWIWfI4FmVm6OBvZG7AM4kp2oU0sCPCgk/CxR3f8t6ddy+1YQmM5HHDkR2SolPNMN7yBR6Rk/1Q==",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "ZhuiGuang",
+      "name": "追光┃秒播",
+      "type": 3,
+      "api": "csp_ZhuiGuang",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "AXlxxeFMQUygYqjfv0U2g4jvmGEwGHxRDc16UwVEtEdI+RW+U64WM81+ekiZURXdwO6cbtWZjC1c+VNQoJPcXzF+y7uyOkrlnP999nwzthRzXNK4ZQvIeh/AGKB1rbPlSQ==",
+      "group": "影视",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
       "key": "huashuo",
       "name": "咖啡┃老剧",
       "type": 3,
@@ -773,6 +796,7 @@
         "site": "https://film.symx.club",
         "danmu": true
       },
+      "group": "影视",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -784,20 +808,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AbDSnwIkJDvo7G71T5sPfXC9p8mld+Lq1GwdXyo3vQwKKzP+p00I5p6hmYKFKyBPUQQKJWCM8JSF8PT6UNfT7pDk3geDivti4JhF74RDBap93kFH13tpWdWnVCXDalBgTA==",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
-      "key": "JuXiaFan",
-      "name": "下饭┃1080",
-      "type": 3,
-      "api": "csp_JuXiaFan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "site": "http://jumianfei.com",
-        "danmu": true
-      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -899,12 +909,12 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "bubu_spider",
+      "key": "YunDuo",
       "name": "大鹅┃1080",
       "type": 3,
       "api": "csp_YunDuo",
       "searchable": 1,
-      "quickSearch": 1,
+      "changeable": 1,
       "filterable": 1,
       "ext": {
         "host": "https://323433ssdfd.top",
@@ -915,6 +925,77 @@
         "sign": "ddtvf65f3a83d6d9ad6f",
         "danmu": true
       },
+      "group": "影视",
+      "quickSearch": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "ShanJu",
+      "name": "闪剧┃1080",
+      "type": 3,
+      "api": "csp_ShanJu",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 15,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "cy_hellosht",
+      "name": "K影┃1080",
+      "type": 3,
+      "api": "csp_Hellosht",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "cy_zyt",
+      "name": "自由┃1080",
+      "type": 3,
+      "api": "csp_ZiYouTong",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "Mahua",
+      "name": "麻花┃1080",
+      "type": 3,
+      "api": "csp_NiuLai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "影视",
+      "ext": "AcHub8b9jayToa2YEcX1zCQ3NANan0vWmKdUrihV0MjuQcRDZzxL1LnH5XdXhFa1OGBHoELfxlYeU3a/c9KXiyevorFmglj00T3+ZB85cxDs",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "YunYun",
+      "name": "云韵┃1080",
+      "type": 3,
+      "api": "csp_NiuLai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "影视",
+      "ext": "AesAT4mbQyBGey6/9gf3CbbyWpz3Q/strfi4behgwTlEGeV4hgWZTI8wduyerOdueqkU2NqhjOFUv26uRC24FZyR1WbrRtwd5w1+tyRFN9nF1wbpqIEHaT57bnQltm2D5Q==",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "cy_y5",
+      "name": "Y影┃1080",
+      "type": 3,
+      "api": "csp_Y5",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -926,28 +1007,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AbGbbsPV6/Ukv9ymQMYxLRv7tQnE/GOorfj9ER8uWmpUQOlNw0/qvUNtBGxW1TDcl27KMxOnNHWOKntYnrqecm07WT/uUWzwjREXBV9luVBLH+9tA71vttldtsfvdf94rQ==",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
-      "key": "SanJiaoZhou",
-      "name": "云聚┃4K",
-      "type": 3,
-      "api": "csp_App88",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "Adi+00UDqxZJLigE+fuMXHeZ1NBt1x8KmX2yIhRmLg2kwxQOX1gOlEXaJLsLNQeL5p3DM1RZ6ZRJZWlZYhGYEQMcwAZcRCahxNNYNiQg5Y8iGumj0Q1SFIIfZJdjwlZwoNsOxEfKTmPw+pblIpsEJHQ=",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
-      "key": "YunZhenXiang",
-      "name": "云享┃4K",
-      "type": 3,
-      "api": "csp_YunZhenXiang",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AZhP26sTbaJV7OoccK2Rne2KFadNDgoflPseNwgOoFIhOYZ5cH7lnTqaT/QZJGgQWMTAVAiECJBKp+ZgtIiKEvlhGlOnLbfyV8NUlwJ/3hiU15K1FPfbvRu6LZmAzPEvTg==",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -977,7 +1036,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "ARW5G3dI8+kRGFZVm99CEj84aiRfEmSa9cOJahkOKr5toa7UllLsul7GG6JHFdjCL8V0srL8TxNP6atl9QwOXSQ=",
+      "ext": "AVPTvBIDo5ym2UN8jwrraLQPDWJ5MhseF4pCZ5Lzqphm1Btw1hekwDgXsCxmxjMDnslZx7WJeqLSdGwTpq1iEJk=",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -999,7 +1058,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "AWmcr6wsp6vkrEcvz5fTQ8FpaWYTkp3akQvpcvTZ1Q4mJaUWWcBPClwLifL8+ERHV9QY5WtbY3yaAesbAe6HuT1qR9awWi8BfTBwB3s+BakCusqj7XFy/IMr5y4r9iaBxA==",
+      "ext": "Aduxpjd5cu2Bj/6fNyGXLoXucs3FFrJh3b8AoJwT+mzU5xAbcVlOv1X7lGqxVxU6tY2Q156sycDUrjI5BMDsFDkWlH6A/tGRRpLZJUhz/bkS",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -1007,7 +1066,7 @@
       "name": "泽远┃4K",
       "type": 3,
       "api": "csp_App88",
-      "ext": "ATNzA1zM+otwNyj39kYIffOCJbCw38NbsoeKzYpOueFt/yLqcHkFl0VT+8RwQq88jlZTkh8gwZ9vd1Mhwem+fI/UzjCwJRKBlXd4ugJPRZmR",
+      "ext": "AakFfJ6yTssQnGfXrE7wsUNCvJhRFdPR9IvTb8jULax2hX+NMH8QZi/EEuk7pkmF0aAb5qjfXsgbV8wEiePZHom98RvUOtVmgkPlQKgi/wWj",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -1189,6 +1248,18 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
+      "key": "AppZy_Muqi",
+      "name": "秋水┃APP",
+      "type": 3,
+      "api": "csp_AppZy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "ASqJTwdQsp3uGn9p/0sG4TLBrWR+o+NgzT/H92oSY9TTxKLHGo+eGmxTqmRS0ALXgL3wgQTi/0HC9mCmYNN00Ih7FnZHdHFoaOn4PDmQvB+l",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
       "key": "Rebo",
       "name": "映潮┃APP",
       "type": 3,
@@ -1266,18 +1337,14 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "lyys",
+      "key": "蓝鹰",
       "name": "蓝鹰┃APP",
       "type": 3,
-      "api": "csp_AppQiOpen",
+      "api": "csp_AppSourceBridge",
       "searchable": 1,
-      "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
+      "ext": "AaiPECbFakg8klDtFZyj7ogM4HHlunJTckyotCRYluzls/oIlYWAVeGE/QLQxZfOUaYI05jL3o14GhvfgAvztMt8Skht4vbTzMY7r515JXUNl79l0dSmJSt+r7V9qE6CLw==",
+      "filterable": 1,
+      "changeable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -1293,7 +1360,7 @@
     },
     {
       "key": "CZ",
-      "name": "映坊┃影视",
+      "name": "厂长┃影视",
       "type": 3,
       "api": "csp_CZ",
       "searchable": 1,
@@ -1457,6 +1524,7 @@
         "password": "xiaomi888",
         "danmu": true
       },
+      "group": "动漫",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -1471,16 +1539,33 @@
         "email": "",
         "password": ""
       },
+      "group": "动漫",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "共和",
-      "name": "共和┃动漫",
+      "key": "ghg",
+      "name": "国国┃动漫",
       "type": 3,
       "api": "csp_Dmghg",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "group": "动漫",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
+    },
+    {
+      "key": "ACFun",
+      "name": "ACFun┃合集",
+      "type": 3,
+      "api": "csp_ACFun",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -1683,7 +1768,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
+        "json": "https://yc.wya6.cn/zhwj/txt/0075389dca9afadd4614e9713765ff17.txt"
       },
       "style": {
         "type": "rect",
@@ -1700,7 +1785,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt"
+        "json": "https://yc.wya6.cn/zhwj/txt/6496356286589c68f52c2f99c0c674c7.txt"
       },
       "style": {
         "type": "rect",
@@ -1741,7 +1826,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+        "json": "https://yc.wya6.cn/zhwj/txt/89370c8ddf36b5e1beb4d71adb921bda.txt"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
@@ -1758,7 +1843,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+        "json": "https://yc.wya6.cn/zhwj/txt/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
@@ -1775,7 +1860,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt"
+        "json": "https://yc.wya6.cn/zhwj/txt/8f55d520f8d70056695740ef151744a7.txt"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
@@ -1792,7 +1877,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "json": "https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt"
+        "json": "https://yc.wya6.cn/zhwj/txt/c66a4b5356141c49fd45ec51568017b4.txt"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
@@ -1825,12 +1910,13 @@
     },
     {
       "key": "GuaziTY",
-      "name": "青禾┃体育",
+      "name": "瓜子┃体育",
       "type": 3,
       "api": "csp_GuaziTY",
       "searchable": 0,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
+      "ext": "AQf9bd+H+EFhmH0zpojBs8pe5GnaSHoLd2cCwgSu8azPR/XS+4LWQWaQvkpCFb/zfUzD20xqT9ioMQzgHx7q1MNhvKBwAucPaanhe5oNFP6+HKApRsvs2xSErNwrBEYwQg==",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
