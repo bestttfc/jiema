@@ -42,6 +42,25 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "juzi_py",
+      "name": "小汁视频",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/juzi.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "cai_cms",
+      "name": "小多视频",
+      "type": 4,
+      "playerType": 2,
+      "api": "http://116.62.133.86:56688/采集/cai.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "baipiao_js",
       "name": "小鸭聚合",
       "type": 3,
@@ -50,20 +69,10 @@
       "ext": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/js/baipiao.js"
     },
     {
-      "key": "网盘聚合",
-      "name": "小盘聚合",
+      "key": "xdsjh_py",
+      "name": "小风聚合",
       "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/xxAacp/wpwx.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "mode": "",
-        "uc_cookie": "",
-        "quark_cookie": "",
-        "fast": "0"
-      },
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/xdsjh.py",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
