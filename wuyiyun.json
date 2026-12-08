@@ -126,14 +126,13 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
-      "key": "wyt2",
+      "key": "wyt1",
       "name": "叹映┃无意",
-      "type": 3,
-      "api": "https://wy.wya6.cn/wyjs/AppYsV2.js",
+      "type": 4,
+      "api": "https://qsy.wya6.cn/wyjx/cms.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "http://cms.lyyytv.cn/api.php/app/",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -284,7 +283,7 @@
       "api": "csp_WoNiu",
       "searchable": 1,
       "changeable": 1,
-      "ext": "AewX97zNjPgVdOGh1wyMmnhit3tSP+uYUfvmVqKyIYGj+lFXQ49mXsehbz7i1BgV4uQmm0Ml9t8kGdPjv8KpdB4=",
+      "ext": "AYJOHCC4/0OntXJeSl0YoDLwbzqVqvXpVpGRuiiwtUlRIEOJMj8SxOguCMvL6t8wAhlEIYWif2j3bQ9GikjGjls=",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -2144,6 +2143,45 @@
       "playerType": 1,
       "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0"
+    },
+    {
+      "name": "未知直播1",
+      "type": "0",
+      "pass": true,
+      "url": "http://1.94.31.214/live/live9/dgtv.txt",
+      "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
+      "logo": "https://epg.iill.top/logo/{name}.png"
+    },
+    {
+      "name": "未知直播2",
+      "type": "0",
+      "pass": true,
+      "url": "http://1.94.31.214/live/live9/dgtv.txt"
+    },
+    {
+      "name": "未知直播3",
+      "type": "0",
+      "pass": true,
+      "url": "https://raw.giteeusercontent.com/kent110/tv/raw/master/%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1.txt"
+    },
+    {
+      "name": "未知直播4",
+      "type": "0",
+      "pass": true,
+      "url": "https://16268.kstore.space/ylyq.txt"
+    },
+    {
+      "name": "未知直播5",
+      "type": "0",
+      "pass": true,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt"
+    },
+    {
+      "name": "未知直播6",
+      "type": "0",
+      "pass": true,
+      "url": "https://hrtv.118138.xyz/tv_proxy.m3u",
+      "logo": "https://epg.v1.mk/logo/{name}.png"
     },
     {
       "name": "虎牙一起看",
