@@ -17,7 +17,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261206】🐮",
+      "name": "🐮【更新日期:20261208】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -461,15 +461,6 @@
       "name": "🐳斗鱼┃直播🐳",
       "type": 3,
       "api": "csp_LiveAiDouYuGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/fangniu.jar"
-    },
-    {
-      "key": "LiveAiBiLi",
-      "name": "🅱️哔哩┃直播🅱️",
-      "type": 3,
-      "api": "csp_LiveAiBiLiGuard",
       "searchable": 1,
       "changeable": 0,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/fangniu.jar"
