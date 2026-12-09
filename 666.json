@@ -79,6 +79,16 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
+      "key": "py_10bd6256",
+      "name": "免扫网盘",
+      "type": 3,
+      "api": "http://movie.66608880.xyz/tvbox/py/%E5%85%8D%E6%89%AB%E7%BD%91%E7%9B%98.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
       "key": "py_dd5efac5",
       "name": "动漫共和国",
       "type": 3,
