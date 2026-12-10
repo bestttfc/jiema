@@ -4,7 +4,7 @@
   "notice": "马叉虫收集与整理 支持正版人人有责",
   "sites": [
     {
-      "key": "豆瓣导航",
+      "key": "douban",
       "name": "豆瓣导航",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/js/douban.js",
@@ -24,8 +24,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "配置中心",
-      "name": "网盘配置",
+      "key": "Config",
+      "name": "配置中心",
       "type": 3,
       "api": "csp_Config",
       "searchable": 0,
@@ -265,7 +265,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "指南",
+      "key": "K4Zhinan",
       "name": "指南网盘",
       "type": 3,
       "api": "csp_K4Zhinan",
@@ -290,7 +290,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "埋堆堆",
+      "key": "MddNl",
       "name": "埋堆堆免登",
       "type": 3,
       "api": "csp_MddNl",
@@ -300,7 +300,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "韩小圈",
+      "key": "HanXiaoQuan",
       "name": "韩小圈韩视",
       "type": 3,
       "api": "csp_HanXiaoQuan",
@@ -309,7 +309,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "迅雷吧",
+      "key": "Xunlei8",
       "name": "迅雷吧磁力",
       "type": 3,
       "api": "csp_Xunlei8",
@@ -320,7 +320,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "糖豆",
+      "key": "TangDou",
       "name": "糖豆广场舞",
       "type": 3,
       "api": "csp_TangDou",
@@ -452,7 +452,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "抖音直播",
+      "key": "dylive",
       "name": "抖音LIVE",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/dylive.py",
@@ -461,7 +461,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "哔哩直播",
+      "key": "bililive",
       "name": "哔哩LIVE",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/bililive.py",
@@ -470,7 +470,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "斗鱼直播",
+      "key": "douyulive",
       "name": "斗鱼LIVE",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/douyulive.py",
@@ -479,8 +479,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "YY直播",
-      "name": "YYLIVE",
+      "key": "yylive",
+      "name": "歪歪LIVE",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/yylive.py",
       "searchable": 1,
@@ -488,7 +488,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "快手直播",
+      "key": "kslive",
       "name": "快手LIVE",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/kslive.py",
@@ -497,7 +497,7 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "贝乐虎",
+      "key": "BeiLeHu",
       "name": "贝乐虎儿童",
       "type": 3,
       "api": "csp_BeiLeHu",
