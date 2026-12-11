@@ -283,7 +283,7 @@
       "api": "csp_WoNiu",
       "searchable": 1,
       "changeable": 1,
-      "ext": "AQEkE0aJ6YkkhHAsfyhK5dWxbu1+K0ws90M/84W/TH/I9df78ssNxZVi5AY9fvcgAqBFAUxf7EiAQtQMyiwWAXM=",
+      "ext": "AXmjPAUR7/OHZVTrip1y5yaem9qCHAt7ko4hOPiPKjSJt1c/1ppG+V6ytMqNvrBenxPYnoWVaO65pByPQJk4emA=",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
@@ -1460,21 +1460,6 @@
       "genre": "shortdrama",
       "filterable": 1,
       "changeable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
-    },
-    {
-      "key": "kfdj",
-      "name": "咖啡┃短剧",
-      "type": 3,
-      "api": "csp_KaFeiDJ",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "lang": "ds",
-      "genre": "短剧",
-      "ext": {
-        "danmu": true
-      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/wuyiyun.jar"
     },
     {
