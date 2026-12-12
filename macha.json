@@ -21,6 +21,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "ext": "api_key=457518809d02745c52711748f8f4d2a4",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -82,18 +83,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "cai_cms",
-      "name": "多多｜视频",
-      "type": 4,
-      "playerType": 2,
-      "api": "http://116.62.133.86:56688/采集/cai.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
       "key": "xdsjh_py",
       "name": "风驰｜整合",
       "type": 3,
@@ -102,7 +91,7 @@
     },
     {
       "key": "wpkkmd_py",
-      "name": "夸克｜无限",
+      "name": "网盘｜免登",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/wpkkmd.py",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
@@ -153,26 +142,6 @@
           "https://666.666291.xyz",
           "https://www.muou.site",
           "https://www.muou.asia"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "蜡笔",
-      "name": "蜡笔｜网盘",
-      "type": 3,
-      "api": "csp_CloudPan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.fmcf.fun",
-          "https://www.mmpanpan.site",
-          "http://tvpanpan.site",
-          "http://www.tvpanpan.site"
         ]
       },
       "timeout": 60,
@@ -331,15 +300,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "TangDou",
-      "name": "糖豆｜舞蹈",
-      "type": 3,
-      "api": "csp_TangDou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
       "key": "ghgdm_py",
       "name": "共和国｜动漫",
       "type": 3,
@@ -351,6 +311,17 @@
       "name": "路漫漫｜动漫",
       "type": 3,
       "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/lmmdm.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
+      "key": "追番社",
+      "name": "追番社｜短剧",
+      "type": 3,
+      "api": "csp_Zfs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -369,17 +340,6 @@
       "api": "https://nm.4688888.xyz/vod/fanxi/xifan.php/provide/vod/",
       "searchable": 1,
       "changeable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "追番社",
-      "name": "追番社｜短剧",
-      "type": 3,
-      "api": "csp_Zfs",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "genre": "shortdrama",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -413,6 +373,15 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "TangDou",
+      "name": "糖豆｜舞蹈",
+      "type": 3,
+      "api": "csp_TangDou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "qtfm_js",
       "name": "蜻蜓｜广播",
       "type": 3,
@@ -430,27 +399,12 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "体育聚合",
-      "name": "赛事｜聚合",
+      "key": "9580",
+      "name": "9580｜看球",
       "type": 3,
-      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/js/体育聚合.js",
-      "style": {
-        "type": "rect"
-      },
-      "searchable": 1,
-      "changeable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "蜘蛛",
-      "name": "蜘蛛｜体育",
-      "type": 3,
-      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/js/蜘蛛体育.js",
-      "style": {
-        "type": "rect"
-      },
-      "searchable": 1,
-      "changeable": 1,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/kq9580.py",
+      "searchable": 0,
+      "quickSearch": 0,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -513,8 +467,8 @@
       "type": 3,
       "api": "csp_BeiLeHu",
       "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
+      "quickSearch": 1,
+      "changeable": 1,
       "style": {
         "type": "rect"
       },
@@ -697,21 +651,6 @@
       "name": "夏夜",
       "type": 1,
       "url": "https://183933.xyz/xiaye.php?url="
-    },
-    {
-      "name": "小影",
-      "type": 1,
-      "url": "http://191.40.47.125:4025/api/index?parsesId=6&appid=10006&token=881ee295-4bbc-46fd-bc79-b9f7d71a0a5a&videoUrl="
-    },
-    {
-      "name": "嗯嗯",
-      "type": 1,
-      "url": "https://jx.xiaofengtv.com/?4k&key=bhimnopvwDHJKUXYZ4&url="
-    },
-    {
-      "name": "备用",
-      "type": "1",
-      "url": "http://zhuimi.xn--v4q818bf34b.com/moyu/zhuimi?token=gKZXJs5f&url="
     }
   ]
 }
