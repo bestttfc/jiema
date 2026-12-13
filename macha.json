@@ -97,6 +97,13 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "pomo_py",
+      "name": "POMO｜免登",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/pomo.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "YiDong4K",
       "name": "移动｜云盘",
       "type": 3,
@@ -629,6 +636,22 @@
       "name": "可放台",
       "type": 0,
       "url": "https://gh-proxy.org/raw.githubusercontent.com/807080747/zv/main/Liv放.m3u"
+    },
+    {
+      "name": "港台",
+      "url": "http://194.147.100.173/box/tvzb99.php?uid=l1.DLAV-qmzybwUtQg8TJ7V4fWWaHgcIG1l22fougTeQnJAJQ81n5I",
+      "playerType": 3,
+      "playerUserAgent": "qukan",
+      "type": 0,
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "港台1",
+      "url": "http://194.147.100.173/box/tvzb991.php?uid=l1.DLAV-qmzybwUtQg8TJ7V4fWWaHgcIG1l22fougTeQnJAJQ81n5I",
+      "playerType": 3,
+      "playerUserAgent": "qukan",
+      "type": 0,
+      "ua": "okhttp/3.15"
     }
   ],
   "parses": [
