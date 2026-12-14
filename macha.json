@@ -62,6 +62,13 @@
       "ext": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/js/baipiao.js"
     },
     {
+      "key": "baipiaoya_yt_py",
+      "name": "白嫖鸭｜④线",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/baipiaoya_yt.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "yingtan_py",
       "name": "影探｜视频",
       "type": 3,
