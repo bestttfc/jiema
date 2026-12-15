@@ -48,16 +48,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "py_d36cf000",
-      "name": "全站聚合",
-      "type": 3,
-      "api": "http://movie.66608880.xyz/tvbox/py/%E5%85%A8%E7%AB%99%E8%81%9A%E5%90%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "橘汁",
       "name": "🍊橘汁丨蓝光秒播",
       "type": 3,
