@@ -69,6 +69,13 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "baipiaoya_wp2_py",
+      "name": "白嫖鸭｜⑤线",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/baipiaoya_wp2.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "yingtan_py",
       "name": "影探｜视频",
       "type": 3,
@@ -646,7 +653,7 @@
     },
     {
       "name": "港台",
-      "url": "http://194.147.100.173/box/tvzb99.php?uid=l1.DLAV-qmzybwUtQg8TJ7V4fWWaHgcIG1l22fougTeQnJAJQ81n5I",
+      "url": "http://194.147.100.173/box/tvzb99.php?uid=l1.L67OKkUhjBMVbd6RWC9xPZUiUdU84_eX2FXC7OlhZA-WP7bdDPY",
       "playerType": 3,
       "playerUserAgent": "qukan",
       "type": 0,
@@ -654,7 +661,7 @@
     },
     {
       "name": "港台1",
-      "url": "http://194.147.100.173/box/tvzb991.php?uid=l1.DLAV-qmzybwUtQg8TJ7V4fWWaHgcIG1l22fougTeQnJAJQ81n5I",
+      "url": "http://194.147.100.173/box/tvzb991.php?uid=l1.L67OKkUhjBMVbd6RWC9xPZUiUdU84_eX2FXC7OlhZA-WP7bdDPY",
       "playerType": 3,
       "playerUserAgent": "qukan",
       "type": 0,
