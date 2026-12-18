@@ -355,6 +355,26 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaomi.jar"
     },
     {
+      "key": "AiZj",
+      "name": "📺爱追剧┃追剧",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaomi.jar"
+    },
+    {
+      "key": "NiuFan",
+      "name": "🐂牛番┃动漫",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaomi.jar"
+    },
+    {
       "key": "xifan",
       "name": "🥣稀饭┃动漫",
       "type": 3,
