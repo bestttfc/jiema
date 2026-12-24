@@ -1,74 +1,13 @@
 {
   "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-  "logo": "https://img.meituan.net/poiugc/018d4112d5aaf3d0982bb6bbc2bf71b2292451.gif",
+  "logo": "https://movie.66608880.xyz/tvbox/pkg/%E4%B8%89%E5%90%88%E4%B8%80%E6%96%B0%E7%89%88%28sun%2Beasy%2Bwmz%29/img/19.gif?v=43511b78",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-  "warningText": "三合一新版：sun + easy + wmz\n站点 173 个，直播 6 个，更新于 2026-12-24",
+  "warningText": "三合一新版：sun + easy + wmz\n站点 158 个，直播 6 个，更新于 2026-12-24",
   "sites": [
     {
-      "key": "notice_0f13ebad",
-      "name": "引导页(需壳子支持，推荐默影视)",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/notice/%E5%BC%95%E5%AF%BC%E9%A1%B5%28%E9%9C%80%E5%A3%B3%E5%AD%90%E6%94%AF%E6%8C%81%EF%BC%8C%E6%8E%A8%E8%8D%90%E9%BB%98%E5%BD%B1%E8%A7%86%29.py",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "homePage": "https://movie.66608880.xyz/tvbox/config.json",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_0bee2984",
-      "name": "影探聚合",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E5%BD%B1%E6%8E%A2%E8%81%9A%E5%90%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_10bd6256",
-      "name": "免扫网盘",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E5%85%8D%E6%89%AB%E7%BD%91%E7%9B%98.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_nivii4k",
-      "name": "nivii4k免扫动漫",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/nivii4k%E5%85%8D%E6%89%AB%E5%8A%A8%E6%BC%AB.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_bde06c8a",
-      "name": "红果短剧",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_28360368",
-      "name": "直播",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E7%9B%B4%E6%92%AD.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "豆瓣",
-      "name": "🔰豆瓣丨影视推荐",
+      "name": "豆瓣·推荐",
       "type": 3,
       "api": "csp_Douban",
       "indexs": 1,
@@ -77,7 +16,7 @@
     },
     {
       "key": "配置中心",
-      "name": "📥网盘丨配置中心",
+      "name": "网盘·配置",
       "type": 3,
       "api": "csp_Config",
       "searchable": 0,
@@ -89,178 +28,35 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "WebDAV",
-      "name": "🌐WebDav┃资源",
+      "key": "notice_0f13ebad",
+      "name": "引导页（推荐默壳）",
       "type": 3,
-      "api": "csp_WebDAV",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "timeout": 60,
-      "playerType": 2,
-      "style": {
-        "type": "list"
-      },
-      "ext": "{\n    \"vodPic\": \"https://img.meituan.net/content/fbd69c6772ea1da9a198e07f0476fced7864.webp\",\n    \"drives\": [\n        {\n            \"name\": \"七米藍\",\n            \"server\": \"https://al.chirmyram.com/dav\",\n            \"user\": \"alist\",\n            \"pass\": \"alist\"\n        }\n    ]\n}",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "AList",
-      "name": "🌐Alist丨资源",
-      "type": 3,
-      "api": "csp_AList",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "timeout": 60,
-      "playerType": 2,
-      "style": {
-        "type": "list"
-      },
-      "ext": "{\n    \"vodPic\": \"https://img.meituan.net/content/a05346f9a44fa891c49ea458a3bf9ccd3474.webp\",\n    \"drives\":[\n        {\n            \"name\": \"🌌七米蓝🌌\",\n            \"server\": \"https://al.chirmyram.com\"\n        }\n    ]\n}",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "爱盼",
-      "name": "爱盼 • 4K",
-      "type": 3,
-      "api": "csp_AiPan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "卡卡",
-      "name": "卡卡 • 4K",
-      "type": 3,
-      "api": "csp_KKPan",
-      "searchable": 1,
+      "api": "https://movie.66608880.xyz/tvbox/py/notice/%E5%BC%95%E5%AF%BC%E9%A1%B5%28%E9%9C%80%E5%A3%B3%E5%AD%90%E6%94%AF%E6%8C%81%EF%BC%8C%E6%8E%A8%E8%8D%90%E9%BB%98%E5%BD%B1%E8%A7%86%29.py",
+      "searchable": 0,
       "quickSearch": 0,
       "filterable": 0,
+      "homePage": "https://movie.66608880.xyz/tvbox/config.json",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "小霸王本地",
+      "name": "红白游戏(推荐默壳)",
+      "type": 3,
+      "api": "csp_AppXBW",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
       "style": {
-        "type": "list"
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "即刻",
-      "name": "即刻 • 4K",
-      "type": 3,
-      "api": "csp_Jike",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "style": {
-        "type": "list"
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "泡沫",
-      "name": "泡沫 • 4K",
-      "type": 3,
-      "api": "csp_Pomo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://pomo.mom",
-          "https://pomo4k.mom",
-          "https://www.omo1.cc",
-          "https://www.omo2.cc",
-          "https://www.omo3.cc"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "种子",
-      "name": "种子 • 4K",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "searchable": 1,
-      "quickSearch": 0,
-      "ext": {
-        "site": [
-          "https://seedog.cc",
-          "https://seeduck.cc",
-          "https://hubdog.cc"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "茉莉",
-      "name": "茉莉 • 4K",
-      "type": 3,
-      "api": "csp_HDmoli",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://www.hdmoli.com",
-          "https://www.hdmoli.pro"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "七味",
-      "name": "七味 • 4K",
-      "type": 3,
-      "api": "csp_Qiwei",
-      "searchable": 1,
-      "quickSearch": 0,
-      "ext": {
-        "site": [
-          "https://www.75avi.com",
-          "https://www.75mkv.com",
-          "https://www.75dvd.com",
-          "https://www.75film.com",
-          "https://www.75dyw.com"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "搬运",
-      "name": "搬运 • 4K",
-      "type": 3,
-      "api": "csp_BanYunDao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "立播",
-      "name": "立播 • 4K",
-      "type": 3,
-      "api": "csp_Libvio",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://libvio.host",
-          "https://www.libvio.to",
-          "https://libviobd.com"
-        ]
+        "type": "rect",
+        "ratio": 0.75
       },
       "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "Easy-EmbyJS",
-      "name": "简易 | Emby免扫4K",
+      "name": "Emby4K①",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
       "searchable": 1,
@@ -270,102 +66,38 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "多多apk",
-      "name": "满满 | 免扫4K",
+      "key": "nodejs_emby4k",
+      "name": "Emby4K②",
       "type": 3,
-      "api": "csp_YunDuo",
+      "api": "csp_EmbyXSJ",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "host": "https://dduotv.com",
-        "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
-        "dev": "com.web.player",
-        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
-        "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
-        "web-sign": "ddtvf65f3a83d8d9ad6f"
-      },
+      "filterable": 0,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "多多4K",
-      "name": "满满 | 4K",
+      "key": "py_0bee2984",
+      "name": "聚合4k",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "https://movie.66608880.xyz/tvbox/py/%E5%BD%B1%E6%8E%A2%E8%81%9A%E5%90%88.py",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://tv.yydsys.top",
-          "https://tv.yydsys.cc",
-          "https://tv.214521.xyz"
-        ]
-      },
-      "timeout": 60,
+      "ext": "",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "讴歌",
-      "name": "颂歌 | 4K",
+      "key": "py_10bd6256",
+      "name": "夸免4k",
       "type": 3,
-      "api": "csp_PanWebShare",
+      "api": "https://movie.66608880.xyz/tvbox/py/%E5%85%8D%E6%89%AB%E7%BD%91%E7%9B%98.py",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://woog.nxog.eu.org",
-          "https://ogkk.nxog.eu.org",
-          "https://woog.nxog.fun",
-          "https://woog.430520.xyz"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "极影",
-      "name": "极致 | 免扫4K",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/极影.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playable": 1,
-      "ext": "http://cmsyun2.qijiyun.vip/api.php/app/",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "河豚影视",
-      "name": "气泡鱼 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppHT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "魔方",
-      "name": "💠魔方丨蓝光秒播",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "https://www.douy32mf.top",
-        "dataKey": "1234567887654321",
-        "dataIv": "1234567887654321"
-      },
+      "ext": "",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "橘汁",
-      "name": "🍊橘汁丨蓝光秒播",
+      "name": "橘汁4K",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -385,8 +117,28 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
+      "key": "小小苹果",
+      "name": "苹果4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/小苹果APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "咕噜",
+      "name": "咕噜4K",
+      "type": 3,
+      "api": "csp_Gulu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
       "key": "天堂",
-      "name": "🏵️天堂｜蓝光秒播",
+      "name": "天堂4K",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -406,8 +158,135 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
+      "key": "搜剧AI",
+      "name": "看剧4K",
+      "api": "csp_SouJu",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "河豚影视",
+      "name": "河豚4K",
+      "type": 3,
+      "api": "csp_AppHT",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "移动",
+      "name": "移动4K",
+      "type": 3,
+      "api": "csp_Yidong4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "天鹅",
+      "name": "天鹅4K",
+      "type": 3,
+      "api": "csp_AppTe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "华谊",
+      "name": "华谊4K",
+      "type": 3,
+      "api": "csp_AppDrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "appName": "华谊",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.lxf.sncgtzxyx",
+        "host": "",
+        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+        "version": "6.0.0.1",
+        "decrypt": "0"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "nodejs_mino",
+      "name": "MN4K",
+      "type": 3,
+      "api": "csp_MiNOXSJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "pomo",
+      "name": "Pomo4K",
+      "type": 3,
+      "api": "csp_PomoXSJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "site": [
+          "https://pomo.mom"
+        ]
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "nodejs_fourkmp",
+      "name": "MM4K",
+      "type": 3,
+      "api": "csp_FourkmpXSJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "nodejs_yuchu",
+      "name": "予予4K",
+      "type": 3,
+      "api": "csp_YuchuXSJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "nodejs_miaokan4k",
+      "name": "秒秒4K",
+      "type": 3,
+      "api": "csp_MiaokanXSJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "py_nivii4k",
+      "name": "nivii动漫4k",
+      "type": 3,
+      "api": "https://movie.66608880.xyz/tvbox/py/nivii4k%E5%85%8D%E6%89%AB%E5%8A%A8%E6%BC%AB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
       "key": "半日99",
-      "name": "🥰胖妞丨蓝光秒播",
+      "name": "胖妞1080",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -421,72 +300,251 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "布布",
-      "name": "🦊布布丨蓝光秒播",
+      "key": "农民影视",
+      "name": "农民1080",
+      "type": 3,
+      "api": "csp_Wwys",
+      "ext": "https://vip.wwgz.cn:5200",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "热播影视",
+      "name": "热播1080",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "北斗",
+      "name": "北斗1080",
+      "api": "csp_Bdjmcc",
+      "type": 3,
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "厂长",
+      "name": "厂长1080",
+      "type": 3,
+      "api": "csp_Czsapp",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://cz01.vip",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "剧圈99",
+      "name": "剧圈1080",
+      "type": 3,
+      "api": "csp_App99",
+      "ext": {
+        "host": "http://124.221.3.182:19987/app/bn",
+        "appkey": "d1f0c269eab74d93821fffc9befdbbba",
+        "versionName": "1.2.0",
+        "name": "剧圈圈",
+        "package": "com.qingtangxiaozhuan.xyz",
+        "buildNumber": "2002",
+        "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "金牌影视",
+      "name": "金牌1080",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "ixcyy",
+      "name": "澜星1080",
+      "type": 3,
+      "api": "csp_Ixcyy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.ixcyy.tv",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "看么",
+      "name": "看么1080",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "师兄",
+      "name": "师兄1080",
+      "type": 3,
+      "api": "csp_AppV7",
+      "ext": {
+        "host": "http://appp.dsx.ac/ndsx.php",
+        "version": "4.0.6",
+        "version_number": "4006",
+        "pk_id": "com.qdsj.zxt.hzjc",
+        "build_time": "1790053427039",
+        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
+        "apk_length": "59954699",
+        "platform": "",
+        "platform_version": "TP1A.220624.014",
+        "user_agent": "Dart/3.11 (dart:io)"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "蓝鹰",
+      "name": "蓝鹰1080",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "蓝鸟",
+      "name": "蓝鸟1080",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
+        "dataKey": "oW5UxZ5kWVr1DI69",
+        "dataIv": "oW5UxZ5kWVr1DI69",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "八戒影视",
+      "name": "天蓬1080",
+      "type": 3,
+      "api": "csp_AppBJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "新影视",
+      "name": "新映1080",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/新影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "FreeOK",
+      "name": "自由通1080",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/FreeOK.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "多多apk",
+      "name": "满满1080",
       "type": 3,
       "api": "csp_YunDuo",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "host": "https://323433ssdfd.top",
-        "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
-        "aid": "com.web.player",
+        "host": "https://dduotv.com",
+        "dev": "com.web.player",
+        "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
         "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
-        "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
-        "sign": "ddtvf65f3a83d6d9ad6f"
+        "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+        "web_sign": "ddtvf65f3a83d8d9ad6f"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "小小苹果",
-      "name": "🍎小苹果丨秒播",
+      "key": "腾讯视频",
+      "name": "企鹅1080",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/小苹果APP.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/腾讯.js",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "咕噜",
-      "name": "🐧咕噜丨蓝光秒播",
+      "key": "爱奇艺视频",
+      "name": "猕猴桃1080",
       "type": 3,
-      "api": "csp_Gulu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/爱奇艺.js",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "移动",
-      "name": "🌐移动丨4K免扫",
+      "key": "优酷视频",
+      "name": "优裤1080",
       "type": 3,
-      "api": "csp_Yidong4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 60,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/优酷.js",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "网盘分享",
-      "name": "🌐网盘丨资源库",
+      "key": "芒果视频",
+      "name": "芒果1080",
       "type": 3,
-      "api": "csp_PanShare",
-      "searchable": 0,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/芒果.js",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "哔哩哔哩",
+      "name": "B站1080",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/B站.js",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "韩圈",
+      "name": "韩圈1080",
+      "type": 3,
+      "api": "csp_Hxq",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "1905",
+      "name": "1905怀旧",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
       "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/refs/heads/master/json/share.json",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "指南",
-      "name": "💿原盘｜4K_iso",
+      "key": "小丑",
+      "name": "小丑网盘",
       "type": 3,
       "api": "csp_4KZhinan",
       "searchable": 1,
@@ -494,7 +552,7 @@
       "filterable": 1,
       "ext": {
         "site": [
-          "https://4kzn.cc"
+          "https://4kxc.com"
         ]
       },
       "timeout": 60,
@@ -502,7 +560,7 @@
     },
     {
       "key": "玩耦",
-      "name": "💯玩耦｜4K臻享",
+      "name": "玩偶网盘",
       "type": 3,
       "api": "csp_Wogg",
       "searchable": 1,
@@ -523,7 +581,7 @@
     },
     {
       "key": "木偶",
-      "name": "💯木偶｜4K臻享",
+      "name": "木偶网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -543,7 +601,7 @@
     },
     {
       "key": "花卷真彩",
-      "name": "💯花卷丨4K臻彩",
+      "name": "花卷网盘",
       "api": "csp_HJZhenCai",
       "type": 3,
       "searchable": 1,
@@ -559,7 +617,7 @@
     },
     {
       "key": "快映",
-      "name": "💯快映｜4K臻享",
+      "name": "快映网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -577,7 +635,7 @@
     },
     {
       "key": "蜡笔",
-      "name": "💯蜡笔｜4K臻享",
+      "name": "蜡笔网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -597,7 +655,7 @@
     },
     {
       "key": "多多",
-      "name": "💯多多｜4K臻享",
+      "name": "多多网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -616,7 +674,7 @@
     },
     {
       "key": "闪电",
-      "name": "💯闪电｜4K臻享",
+      "name": "闪电网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -634,7 +692,7 @@
     },
     {
       "key": "欧哥",
-      "name": "💯欧哥｜4K臻享",
+      "name": "欧哥网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -654,7 +712,7 @@
     },
     {
       "key": "虎斑",
-      "name": "💯虎斑｜4K臻享",
+      "name": "虎斑网盘",
       "type": 3,
       "api": "csp_PanWebShare",
       "searchable": 1,
@@ -672,7 +730,7 @@
     },
     {
       "key": "libvio",
-      "name": "💯立播丨4K网盘",
+      "name": "立播网盘",
       "type": 3,
       "api": "csp_Libvio",
       "searchable": 1,
@@ -681,7 +739,7 @@
     },
     {
       "key": "Juying",
-      "name": "💯聚影丨4K网盘",
+      "name": "聚影网盘",
       "type": 3,
       "api": "csp_Juying",
       "searchable": 1,
@@ -691,30 +749,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "Wn4k",
-      "name": "🐌蜗牛丨4K网盘",
-      "type": 3,
-      "api": "csp_Wn4k",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "guanying",
-      "name": "🌀观影丨4K网盘",
-      "type": 3,
-      "api": "csp_GuanYing",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "sou4k",
-      "name": "💯搜4K丨网盘资源",
+      "name": "搜4k网盘",
       "api": "csp_Sou4K",
       "type": 3,
       "searchable": 1,
@@ -724,7 +760,7 @@
     },
     {
       "key": "SeedHub",
-      "name": "💯Seed丨网盘资源",
+      "name": "Seed网盘",
       "type": 3,
       "api": "csp_SeedHub",
       "searchable": 1,
@@ -742,24 +778,36 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "小丑",
-      "name": "🤡小丑丨4K网盘",
+      "key": "卡卡",
+      "name": "卡卡网盘",
       "type": 3,
-      "api": "csp_4KZhinan",
+      "api": "csp_KKPan",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "https://4kxc.com"
-        ]
+      "quickSearch": 0,
+      "filterable": 0,
+      "style": {
+        "type": "list"
+      },
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "即刻",
+      "name": "即刻网盘",
+      "type": 3,
+      "api": "csp_Jike",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "style": {
+        "type": "list"
       },
       "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "hdmoli",
-      "name": "🅾️HDmoli丨网盘",
+      "name": "HDmoli网盘",
       "type": 3,
       "api": "csp_HDMoli",
       "searchable": 1,
@@ -768,7 +816,7 @@
     },
     {
       "key": "xgyk",
-      "name": "⭐星光影库丨网盘",
+      "name": "星光网盘",
       "type": 3,
       "api": "csp_XingGuang",
       "searchable": 1,
@@ -782,7 +830,7 @@
     },
     {
       "key": "qiwei",
-      "name": "🍃七味丨网盘资源",
+      "name": "七味网盘",
       "type": 3,
       "api": "csp_Qiwei",
       "searchable": 0,
@@ -800,23 +848,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "pomo",
-      "name": "🅿️Pomo丨网盘资源",
-      "type": 3,
-      "api": "csp_Pomo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "site": [
-          "https://pomo.mom"
-        ]
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "双星",
-      "name": "🌐双星｜4K网盘",
+      "name": "双星网盘",
       "type": 3,
       "api": "csp_ShuangXing",
       "searchable": 1,
@@ -826,6 +859,93 @@
         "type": "list"
       },
       "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "Wn4k",
+      "name": "🐌蜗牛网盘",
+      "type": 3,
+      "api": "csp_Wn4k",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "guanying",
+      "name": "🌀观影网盘",
+      "type": 3,
+      "api": "csp_GuanYing",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "WebDAV",
+      "name": "🌐WebDav",
+      "type": 3,
+      "api": "csp_WebDAV",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "timeout": 60,
+      "playerType": 2,
+      "style": {
+        "type": "list"
+      },
+      "ext": "{\n    \"vodPic\": \"https://img.meituan.net/content/fbd69c6772ea1da9a198e07f0476fced7864.webp\",\n    \"drives\": [\n        {\n            \"name\": \"七米藍\",\n            \"server\": \"https://al.chirmyram.com/dav\",\n            \"user\": \"alist\",\n            \"pass\": \"alist\"\n        }\n    ]\n}",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "AList",
+      "name": "🌐Alist",
+      "type": 3,
+      "api": "csp_AList",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "timeout": 60,
+      "playerType": 2,
+      "style": {
+        "type": "list"
+      },
+      "ext": "{\n    \"vodPic\": \"https://img.meituan.net/content/a05346f9a44fa891c49ea458a3bf9ccd3474.webp\",\n    \"drives\":[\n        {\n            \"name\": \"🌌七米蓝🌌\",\n            \"server\": \"https://al.chirmyram.com\"\n        }\n    ]\n}",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "指南",
+      "name": "💿原盘4K_iso",
+      "type": 3,
+      "api": "csp_4KZhinan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://4kzn.cc"
+        ]
+      },
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "网盘分享",
+      "name": "🌐网盘",
+      "type": 3,
+      "api": "csp_PanShare",
+      "searchable": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list",
+        "ratio": 1.433
+      },
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/refs/heads/master/json/share.json",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
@@ -892,567 +1012,6 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "韩圈",
-      "name": "🌼韩圈｜蓝光韩剧",
-      "type": 3,
-      "api": "csp_Hxq",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "农民影视",
-      "name": "🌾农民｜蓝光秒播",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "热播影视",
-      "name": "🌞热播｜蓝光秒播",
-      "type": 3,
-      "api": "csp_AppRJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "url": "http://v.rbotv.cn"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "蛋蛋鸭",
-      "name": "🦆看鸭丨蓝光秒播",
-      "type": 3,
-      "api": "csp_Kanya",
-      "searchable": 1,
-      "quick": 1,
-      "ext": "https://www.kankanya.pro",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "搜剧AI",
-      "name": "🎈看剧AI丨蓝光秒播",
-      "api": "csp_SouJu",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "北斗",
-      "name": "🛸北斗丨蓝光秒播",
-      "api": "csp_Bdjmcc",
-      "type": 3,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "厂长",
-      "name": "🏪厂长｜蓝光影视",
-      "type": 3,
-      "api": "csp_Czsapp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://cz01.vip",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "gulu",
-      "name": "🐧咕噜丨蓝光秒播",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/main/py/咕噜咕噜.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "剧圈99",
-      "name": "⭕剧圈丨蓝光秒播",
-      "type": 3,
-      "api": "csp_App99",
-      "ext": {
-        "host": "http://124.221.3.182:19987/app/bn",
-        "appkey": "d1f0c269eab74d93821fffc9befdbbba",
-        "versionName": "1.2.0",
-        "name": "剧圈圈",
-        "package": "com.qingtangxiaozhuan.xyz",
-        "buildNumber": "2002",
-        "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "独播影视",
-      "name": "🧿独播｜蓝光秒播",
-      "type": 3,
-      "api": "csp_Duboku",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "金牌影视",
-      "name": "🧿金牌｜蓝光秒播",
-      "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "ixcyy",
-      "name": "🏡澜星丨蓝光影视",
-      "type": 3,
-      "api": "csp_Ixcyy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.ixcyy.tv",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "爱看机器人",
-      "name": "🧿爱看｜蓝光秒播",
-      "type": 3,
-      "api": "csp_Ikanbot",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "天堂1",
-      "name": "🎬电影天堂丨蓝光",
-      "type": 3,
-      "api": "csp_AppYsV2",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2,
-      "ext": "http://39.105.18.5:5565/api.php/app/",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "一起",
-      "name": "👀一起看丨蓝光影视",
-      "type": 3,
-      "api": "csp_AppYQK",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "1905",
-      "name": "🎥1905｜蓝光秒播",
-      "type": 3,
-      "api": "csp_Web1905",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩视频",
-      "name": "🅱️哔哩｜影视资源",
-      "type": 3,
-      "api": "csp_BiliYS",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "ext": {
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "果果短剧",
-      "name": "🍎果果丨短剧爽看",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py",
-      "genre": "shortdrama",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "七猫短剧",
-      "name": "🐱七猫丨短剧爽看",
-      "type": 3,
-      "api": "csp_ShortQimao",
-      "genre": "shortdrama",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "河马短剧",
-      "name": "🦛河马丨短剧爽看",
-      "type": 3,
-      "api": "csp_ShortHema",
-      "genre": "shortdrama",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "围观短剧",
-      "name": "🏖️围观丨短剧爽看",
-      "type": 3,
-      "api": "csp_ShortWeiguan",
-      "genre": "shortdrama",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "好看短剧",
-      "name": "💞好看丨短剧爽看",
-      "type": 3,
-      "api": "csp_ShortHaokan",
-      "genre": "shortdrama",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "星芽短剧",
-      "name": "🌱星芽丨短剧爽看",
-      "type": 3,
-      "api": "csp_ShortXingya",
-      "genre": "shortdrama",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "88看球",
-      "name": "⚽88｜看球体育",
-      "type": 3,
-      "api": "csp_Sports88",
-      "gridview": 3,
-      "style": {
-        "type": "rect",
-        "ratio": 1.0009
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "咖啡",
-      "name": "⚽咖啡丨体育直播",
-      "type": 3,
-      "api": "csp_SportsKafei",
-      "style": {
-        "type": "rect",
-        "ratio": 1.0009
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "飞球体育",
-      "name": "⚽飞球丨体育直播",
-      "type": 3,
-      "api": "csp_SportsFeiqiu",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "瓜子体育",
-      "name": "⚽瓜子丨体育直播",
-      "type": 3,
-      "api": "csp_SportsGuazi",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "kwms",
-      "name": "🎶裤硪丨音乐合集",
-      "type": 3,
-      "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/py/kuwo.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "音乐",
-      "name": "🎶听海丨音乐合集",
-      "type": 3,
-      "api": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/JS/tinghai.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "呦呦DJ",
-      "name": "🎶呦呦｜DJ音乐",
-      "type": 3,
-      "api": "csp_Djuu",
-      "style": {
-        "type": "rect",
-        "ratio": 1.0009
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "蜻蜓FM",
-      "name": "📻蜻蜓｜FM频道",
-      "type": 3,
-      "api": "csp_QingtingFM",
-      "style": {
-        "type": "rect",
-        "ratio": 1.0009
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "yuetingba",
-      "name": "🍊悦听吧",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/main/py/悦听吧.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "博看听书",
-      "name": "📕博看丨听书资源",
-      "type": 3,
-      "api": "csp_TingBokan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "戏曲多多",
-      "name": "🎭梨园戏曲｜听戏",
-      "type": 3,
-      "api": "csp_AppLY",
-      "style": {
-        "type": "rect",
-        "ratio": 1.0009
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩合集",
-      "name": "🅱️哔哩｜资源合集",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "ext": {
-        "json": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/json/B站.png",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩哔哩演唱会",
-      "name": "🅱️哔哩｜音乐合集",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": {
-        "n": "哔哩音乐",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩哔哩听书",
-      "name": "🅱️哔哩｜听书合集",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": {
-        "n": "哔哩听书",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩哔哩相声",
-      "name": "🅱️哔哩｜相声合集",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": {
-        "n": "哔哩相声",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩哔哩小品",
-      "name": "🅱️哔哩｜小品合集",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": {
-        "n": "哔哩小品",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩哔哩戏曲",
-      "name": "🅱️哔哩｜戏曲合集",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": {
-        "n": "哔哩戏曲",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "少儿教育",
-      "name": "📚少儿｜教育资源",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": {
-        "n": "少儿教育",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "小学课堂",
-      "name": "📚小学｜课堂资源",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": {
-        "n": "小学课堂",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "初中课堂",
-      "name": "📚初中｜课堂资源",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": {
-        "n": "初中课堂",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "高中课堂",
-      "name": "📚高中｜课堂资源",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": {
-        "n": "高中课堂",
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "急救教学",
-      "name": "🚨急救｜教学学堂",
-      "type": 3,
-      "api": "csp_FirstAid",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 3.8
-      },
-      "gridview": "0-0-4.1",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "养生堂",
-      "name": "🪆养生｜知识学堂",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "ext": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/XBPQ/养生堂.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
@@ -1589,170 +1148,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "push_agent",
-      "name": "⚓手机｜推送视频",
-      "type": 3,
-      "api": "csp_Push",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "一起影视",
-      "name": "一起 • APP",
-      "type": 3,
-      "api": "csp_AppYQK",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "天鹅",
-      "name": "天鹅 • APP",
-      "type": 3,
-      "api": "csp_AppTe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "看么",
-      "name": "看么 • APP",
-      "type": 3,
-      "api": "csp_KanJuMe",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "师兄",
-      "name": "师兄 • APP",
-      "type": 3,
-      "api": "csp_AppV7",
-      "ext": {
-        "host": "http://appp.dsx.ac/ndsx.php",
-        "version": "4.0.6",
-        "version_number": "4006",
-        "pk_id": "com.qdsj.zxt.hzjc",
-        "build_time": "1790053427039",
-        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
-        "apk_length": "59954699",
-        "platform": "",
-        "platform_version": "TP1A.220624.014",
-        "user_agent": "Dart/3.11 (dart:io)"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "华谊",
-      "name": "华谊 • APP",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "华谊",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.lxf.sncgtzxyx",
-        "host": "",
-        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
-        "version": "6.0.0.1",
-        "decrypt": "0"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "苹果",
-      "name": "苹果 • APP",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "小苹果",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.juechufsh.android.xpg1",
-        "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version": "1.0.0.3",
-        "decrypt": "1"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "蓝鹰",
-      "name": "蓝鹰 • APP",
-      "type": 3,
-      "api": "csp_AppQi",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
-        "dataKey": "URTv126FWgep6QQy",
-        "dataIv": "URTv126FWgep6QQy",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "蓝鸟",
-      "name": "蓝鸟 • APP",
-      "type": 3,
-      "api": "csp_AppQi",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
-        "dataKey": "oW5UxZ5kWVr1DI69",
-        "dataIv": "oW5UxZ5kWVr1DI69",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "星缘",
-      "name": "星梦 • APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": "https://ys.vidz.asia/yz.txt",
-        "dataKey": "29f93259f461f29c",
-        "dataIv": "29f93259f461f29c"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "茉莉Get",
-      "name": "茉莉 • APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
-        "dataKey": "88689667dce61725",
-        "dataIv": "88689667dce61725",
-        "ua": "ExoPlayerLib/2.18.1"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "ACFun",
-      "name": "ACFun • 合集",
+      "name": "ACFun",
       "type": 3,
       "api": "csp_ACFun",
       "searchable": 1,
@@ -1766,113 +1163,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "三六零",
-      "name": "三六零 • 视频",
-      "type": 3,
-      "api": "csp_SP360",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "玩偶",
-      "name": "玩偶 • 4K",
-      "type": 3,
-      "api": "csp_Wogg",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.wogg.live",
-          "https://woggpan.888484.xyz",
-          "https://wogg.xxooo.cf",
-          "https://woggpan.xxooo.cf"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "花卷",
-      "name": "花卷 • 4K",
-      "type": 3,
-      "api": "csp_PanWebShareHJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.hjzhencai.top",
-          "https://www.huanjuanwp.shop"
-        ]
-      },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "看剧",
-      "name": "看剧 • 影视",
-      "type": 3,
-      "api": "csp_KanJuAI",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "懂片",
-      "name": "懂片 • 影视",
-      "type": 3,
-      "api": "csp_DongPian",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "星辰影视",
-      "name": "星辰 • 影视",
-      "type": 3,
-      "api": "csp_XingChen",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "旺旺影视",
-      "name": "旺旺 • 影视",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "瓜子影视",
-      "name": "瓜子 • 影视",
-      "type": 3,
-      "api": "csp_Gz360",
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://api.w32z7vtd.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com",
-          "https://gzapi.45366fut.com",
-          "https://gzapi.n55zw7th.com",
-          "https://gzapi.tt9butrf.com",
-          "https://gzapi.unggfd5u.com"
-        ]
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "厂长影视",
-      "name": "厂长 • 影视",
-      "type": 3,
-      "api": "csp_Czsapp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.4kcz.com",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "番社动漫",
-      "name": "番社 • 动漫",
+      "name": "番社动漫",
       "type": 3,
       "api": "csp_XBPQ",
       "ext": {
@@ -1899,62 +1191,43 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "赏月动漫",
-      "name": "赏月 • 动漫",
-      "type": 3,
-      "api": "csp_AnimeTsukimi",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "稀饭动漫",
-      "name": "稀饭 • 动漫",
+      "name": "稀饭动漫",
       "type": 3,
       "api": "csp_AnimeXifan",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "巴士动漫",
-      "name": "巴士 • 动漫",
+      "name": "巴士动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "吉里动漫",
-      "name": "吉里 • 动漫",
+      "name": "吉里动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "花子动漫",
-      "name": "花子 • 动漫",
+      "name": "花子动漫",
       "type": 3,
       "api": "csp_AnimeHuazi",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
       "key": "漫国动漫",
-      "name": "漫国 • 动漫",
+      "name": "漫国动漫",
       "type": 3,
       "api": "csp_AnimeGHG",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "荐片",
-      "name": "荐片 • 磁力",
-      "api": "csp_JianPian",
-      "type": 3,
-      "ext": {
-        "site": [
-          "https://www.zxfmj.com"
-        ]
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "New6v",
-      "name": "New6V • 磁力",
+      "name": "New6V磁力",
       "type": 3,
       "api": "csp_New6v",
       "searchable": 1,
@@ -1965,7 +1238,7 @@
     },
     {
       "key": "美剧迷",
-      "name": "美剧迷 • 磁力",
+      "name": "美剧迷磁力",
       "type": 3,
       "api": "csp_MeijuMi",
       "searchable": 1,
@@ -1975,7 +1248,7 @@
     },
     {
       "key": "迅雷吧",
-      "name": "迅雷吧 • 磁力",
+      "name": "迅雷吧磁力",
       "type": 3,
       "api": "csp_Xunlei8",
       "searchable": 1,
@@ -1986,7 +1259,7 @@
     },
     {
       "key": "电影港",
-      "name": "电影港 • 磁力",
+      "name": "电影港磁力",
       "type": 3,
       "api": "csp_DianYingG",
       "searchable": 1,
@@ -1995,46 +1268,100 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "光鸭云盘",
-      "name": "光鸭 • 云盘",
+      "key": "hongguo_sdk_jar",
+      "name": "🍎红果短剧",
       "type": 3,
-      "api": "csp_PanGuangya",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
+      "api": "csp_HongGuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "signing": "auto",
+        "cache_mb": 512
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "酷乐",
-      "name": "酷乐 • 搜索",
+      "key": "七猫短剧",
+      "name": "🐱七猫短剧",
       "type": 3,
-      "api": "csp_KuLe",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "timeout": 60,
+      "api": "csp_ShortQimao",
+      "genre": "shortdrama",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "百酷",
-      "name": "百酷 • 搜索",
+      "key": "河马短剧",
+      "name": "🦛河马短剧",
       "type": 3,
-      "api": "csp_Baiku",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "timeout": 60,
+      "api": "csp_ShortHema",
+      "genre": "shortdrama",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "咖啡体育",
-      "name": "咖啡 • 体育",
+      "key": "围观短剧",
+      "name": "🏖️围观短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "genre": "shortdrama",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "好看短剧",
+      "name": "💞好看短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "genre": "shortdrama",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "星芽短剧",
+      "name": "🌱星芽短剧",
+      "type": 3,
+      "api": "csp_ShortXingya",
+      "genre": "shortdrama",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "88看球",
+      "name": "⚽88看球体育",
+      "type": 3,
+      "api": "csp_Sports88",
+      "gridview": 3,
+      "style": {
+        "type": "rect",
+        "ratio": 1.0009
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "咖啡",
+      "name": "⚽咖啡直播体育",
       "type": 3,
       "api": "csp_SportsKafei",
+      "style": {
+        "type": "rect",
+        "ratio": 1.0009
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "飞球体育",
+      "name": "⚽飞球直播体育",
+      "type": 3,
+      "api": "csp_SportsFeiqiu",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "瓜子体育",
+      "name": "⚽瓜子直播体育",
+      "type": 3,
+      "api": "csp_SportsGuazi",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -2045,7 +1372,7 @@
     },
     {
       "key": "球通体育",
-      "name": "球通 • 体育",
+      "name": "⚽球通  体育",
       "type": 3,
       "api": "csp_SportQiutong",
       "searchable": 0,
@@ -2057,10 +1384,10 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "听友听书",
-      "name": "听友 • 听书",
+      "key": "博看听书",
+      "name": "📕博看丨听书资源",
       "type": 3,
-      "api": "csp_TingTingyou",
+      "api": "csp_TingBokan",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0,
@@ -2070,243 +1397,130 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "世界听书",
-      "name": "世界 • 听书",
+      "key": "哔哩合集",
+      "name": "🅱️哔哩｜资源合集",
       "type": 3,
-      "api": "https://oss-v1.wangmeipo.cn/236/世界听书.py",
-      "style": {
-        "type": "list"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "堇夏听书",
-      "name": "堇夏 • 听书",
-      "type": 3,
-      "api": "csp_TingJinxia",
+      "api": "csp_Bili",
       "searchable": 1,
       "quickSearch": 0,
-      "changeable": 0,
-      "ext": "https://m.ting15.com",
-      "style": {
-        "type": "list"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "兔小贝",
-      "name": "兔小贝 • 儿童",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 0,
+      "filterable": 0,
       "changeable": 0,
       "style": {
         "type": "rect",
-        "ratio": 1.618
+        "ratio": 1.433
+      },
+      "ext": {
+        "json": "https://wget.la/raw.githubusercontent.com/tushen6/Tomorrow/master/json/B站.png",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "贝乐虎",
-      "name": "贝乐虎 • 儿童",
+      "key": "哔哩视频",
+      "name": "🅱️哔哩｜影视资源",
       "type": 3,
-      "api": "csp_BeiLeHu",
+      "api": "csp_BiliYS",
       "searchable": 1,
       "quickSearch": 0,
+      "filterable": 0,
       "changeable": 0,
       "style": {
         "type": "rect",
-        "ratio": 1.618
+        "ratio": 1.433
+      },
+      "ext": {
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "哔哩哔哩音乐",
-      "name": "哔哩 • 音乐",
+      "key": "哔哩哔哩演唱会",
+      "name": "🅱️哔哩｜音乐合集",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 0,
       "quickSearch": 0,
-      "changeable": 0,
+      "filterable": 0,
       "ext": {
         "n": "哔哩音乐",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
         "type": "rect",
-        "ratio": 1.618
+        "ratio": 1.597
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "小霸王本地",
-      "name": "🎮红白机 | 游戏(推荐默壳)",
+      "key": "哔哩哔哩听书",
+      "name": "🅱️哔哩｜听书合集",
       "type": 3,
-      "api": "csp_AppXBW",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": {
+        "n": "哔哩听书",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+      },
       "style": {
         "type": "rect",
-        "ratio": 0.75
+        "ratio": 1.597
       },
-      "timeout": 60,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "腾讯视频",
-      "name": "📺️企鹅 | 官方",
+      "key": "哔哩哔哩相声",
+      "name": "🅱️哔哩｜相声合集",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/腾讯.js",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "爱奇艺视频",
-      "name": "🥝猕猴桃 | 官方",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/爱奇艺.js",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "优酷视频",
-      "name": "📺️优裤 | 官方",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/优酷.js",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "芒果视频",
-      "name": "🥭芒果 | 官方",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/芒果.js",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "哔哩哔哩",
-      "name": "📺️B站 | 官方",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/B站.js",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "渡渡鸟",
-      "name": "渡渡鸟 | 朝鲜族",
-      "type": 3,
-      "api": "csp_AppDODO",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
       "ext": {
-        "site": [
-          "https://dodotv26.com"
-        ]
+        "n": "哔哩相声",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "timeout": 60,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "邂逅",
-      "name": "邂逅 | 朝鲜族",
+      "key": "哔哩哔哩小品",
+      "name": "🅱️哔哩｜小品合集",
       "type": 3,
-      "api": "csp_AppMEETGO",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
       "ext": {
-        "site": [
-          "https://meetgo19.top"
-        ]
+        "n": "哔哩小品",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "timeout": 60,
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "秀映",
-      "name": "秀映 | 朝鲜族",
+      "key": "哔哩哔哩戏曲",
+      "name": "🅱️哔哩｜戏曲合集",
       "type": 3,
-      "api": "csp_AppSHOWTV",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
       "ext": {
-        "site": [
-          "https://showtv22.top"
-        ]
+        "n": "哔哩戏曲",
+        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "电视王",
-      "name": "电视王 | 朝鲜族",
-      "type": 3,
-      "api": "csp_AppTVZZANG",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "https://tvzzang5.com"
-        ]
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
       },
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "八戒影视",
-      "name": "天蓬 | 影视",
-      "type": 3,
-      "api": "csp_AppBJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "新影视",
-      "name": "新映 | 影视",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/新影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "VIP兔",
-      "name": "贵宾兔 | 影视",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/VIP兔.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "可可影视",
-      "name": "可可豆 | 影视",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/可可影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "FreeOK",
-      "name": "自由通 | 影视",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/FreeOK.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
