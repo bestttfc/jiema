@@ -55,25 +55,12 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "Easy-EmbyJS",
-      "name": "Emby4K①",
+      "key": "ALLLive",
+      "name": "摸鱼直播",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
+      "api": "csp_ALLLive",
       "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "nodejs_emby4k",
-      "name": "Emby4K②",
-      "type": 3,
-      "api": "csp_EmbyXSJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+      "jar": "https://movie.66608880.xyz/tvbox/pkg/%E4%B8%89%E5%90%88%E4%B8%80%E6%96%B0%E7%89%88%28sun%2Beasy%2Bwmz%29/jar/moyu_live.jar"
     },
     {
       "key": "py_0bee2984",
@@ -93,6 +80,27 @@
       "searchable": 1,
       "quickSearch": 1,
       "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "Easy-EmbyJS",
+      "name": "Emby4K①",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/Emby-Easy.js",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "nodejs_emby4k",
+      "name": "Emby4K②",
+      "type": 3,
+      "api": "csp_EmbyXSJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
@@ -276,7 +284,7 @@
     },
     {
       "key": "py_nivii4k",
-      "name": "nivii动漫4k",
+      "name": "nivi4k",
       "type": 3,
       "api": "https://movie.66608880.xyz/tvbox/py/nivii4k%E5%85%8D%E6%89%AB%E5%8A%A8%E6%BC%AB.py",
       "searchable": 1,
@@ -1282,6 +1290,16 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
+      "key": "py_4f4402ee",
+      "name": "🍎红果短剧②",
+      "type": 3,
+      "api": "https://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E2%91%A1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
       "key": "七猫短剧",
       "name": "🐱七猫短剧",
       "type": 3,
@@ -1550,38 +1568,9 @@
   ],
   "lives": [
     {
-      "name": "咪咕TV直播",
-      "type": 1,
-      "url": "http://www.52top.com.cn:678/downloads/migu.txt"
-    },
-    {
-      "name": "央视TV直播",
-      "type": 1,
-      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt"
-    },
-    [],
-    {
-      "name": "Easy央广",
+      "name": "superiptv",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
-      "timeout": 10,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
-      "name": "央广",
-      "type": 0,
-      "url": "http://129.204.52.87:1800",
-      "timeout": 10,
-      "changeable": 1,
-      "playerType": 2
-    },
-    {
-      "name": "央广-聚合",
-      "type": 0,
-      "url": "http://45.192.97.170:5211/801210",
-      "timeout": 10,
-      "changeable": 1,
+      "url": "http://127.0.0.1:5266/iptv.m3u",
       "playerType": 2
     }
   ],
