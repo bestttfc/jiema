@@ -63,24 +63,15 @@
       "jar": "https://movie.66608880.xyz/tvbox/pkg/%E4%B8%89%E5%90%88%E4%B8%80%E6%96%B0%E7%89%88%28sun%2Beasy%2Bwmz%29/jar/moyu_live.jar"
     },
     {
-      "key": "py_0bee2984",
-      "name": "聚合4k",
+      "key": "push_agent",
+      "name": "摸鱼解析",
       "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E5%BD%B1%E6%8E%A2%E8%81%9A%E5%90%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_10bd6256",
-      "name": "夸免4k",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E5%85%8D%E6%89%AB%E7%BD%91%E7%9B%98.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+      "api": "csp_Push",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "timeout": 60,
+      "jar": "https://movie.66608880.xyz/tvbox/pkg/%E4%B8%89%E5%90%88%E4%B8%80%E6%96%B0%E7%89%88%28sun%2Beasy%2Bwmz%29/jar/moyu_live.jar"
     },
     {
       "key": "Easy-EmbyJS",
@@ -101,6 +92,26 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "py_0bee2984",
+      "name": "聚合4k",
+      "type": 3,
+      "api": "https://movie.66608880.xyz/tvbox/py/%E5%BD%B1%E6%8E%A2%E8%81%9A%E5%90%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "py_10bd6256",
+      "name": "夸免4k",
+      "type": 3,
+      "api": "https://movie.66608880.xyz/tvbox/py/%E5%85%8D%E6%89%AB%E7%BD%91%E7%9B%98.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
@@ -549,6 +560,20 @@
       "quickSearch": 0,
       "filterable": 0,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "Local",
+      "name": "摸鱼本地网盘",
+      "type": 3,
+      "api": "csp_Local",
+      "searchable": 0,
+      "changeable": 0,
+      "indexs": 0,
+      "style": {
+        "type": "list"
+      },
+      "ext": "{\r\n  \"shares\": {\r\n    \"115\": [\r\n      \"self 我的115网盘 \",\r\n      \"swz5xxr3697?password=2618 豆瓣|刮削完电影 1\",\r\n      \"swzclog3hdc?password=ub52 豆瓣|未整理电视剧 1\",\r\n      \"swz14e93h4y?password=pce6 豆瓣|动漫动画合集400T 1\",\r\n      \"swz183w36hr?password=x972 豆瓣|国产电视剧_159.78Tb 1\",\r\n      \"swho6hr33k9?password=r158 豆瓣|115收藏总汇_43.73Tb 1 \",\r\n      \"swz69un3fwo?password=8888 豆瓣|115TVB剧整合_74.3T 1\",\r\n      \"swz83nh3hi8?password=qb92 豆瓣|115电影合集_66.74T 1\",\r\n      \"swzuk703z75?password=2228 豆瓣|台剧整合_24.3T  1\",\r\n      \"swz2mt43h4y?password=v005 豆瓣|整合_64.95T 1\",\r\n      \"swhit9y33k9?password=1234 豆瓣|香港经典恐怖片  1\",\r\n      \"swz16lw3nyx?password=bf72 国产剧|毛骗三季+番外_57.94GB \",\r\n      \"swz06d83fs8?password=v2e0 国产剧|繁花＋_45.26GB \",\r\n      \"swz1isp3zrk?password=8023 国产剧|唐朝诡事录全\",\r\n      \"swz96yu36pa?password=gdd5 国产剧|重案六组\",\r\n      \"swhy04333s2?password=6969 国产剧|我是刑警\",\r\n      \"swhq6pg3hb7?password=1122 国产剧|唐人街探案网剧全\",\r\n      \"swz95af3n7s?password=a353 国产剧|少年包青天合集\",\r\n      \"sw6u7zc3fwo?password=8888 国产剧|陈情令_86G \",\r\n      \"sw6u7ep3fwo?password=8888 国产剧|隐秘的角落12集全4K中字_69G \",\r\n      \"sw6u79l3fwo?password=8888 国产剧|沉默的真相12集全4K中字_17G \",\r\n      \"sw6u79p3fwo?password=8888 国产剧|斗罗大陆_46G \",\r\n      \"sw6u72q3fwo?password=8888 国产剧|开端_58G \",\r\n      \"sw6u72m3fwo?password=8888 国产剧|狂飙_77G \",\r\n      \"swhww193np7?password=o8d8 国产剧|公主小妹\",\r\n      \"sw6u7u33fwo?password=8888 国产剧|漫长的季节_36G \",\r\n      \"sw6ukxa3fwo?password=8888 国产剧|梦华录_148G \",\r\n      \"sw6uil53fwo?password=8888 国产剧|琅琊榜_80G \",\r\n      \"sw6u42s3fwo?password=8888 国产剧|苍兰诀_42G \",\r\n      \"sw6u42b3fwo?password=8888 国产剧|甄嬛传_490G \",\r\n      \"sw6ugfa3fwo?password=8888 国产剧|山河令_87G \",\r\n      \"sw6ugfj3fwo?password=8888 国产剧|沉香如屑·沉香重华_125G \",\r\n      \"sw6ugl73fwo?password=8888 国产剧|星汉灿烂·月升沧海_71G \",\r\n      \"sw6ugoj3fwo?password=8888 国产剧|武林外传_104GB \",\r\n      \"sw6ugkc3fwo?password=8888 国产剧|白夜追凶_257G \",\r\n      \"sw6utz93fwo?password=8888 国产剧|知否知否应是绿肥红瘦_119G \",\r\n      \"sw6utfi3fwo?password=8888 国产剧|莲花楼_52G \",\r\n      \"sw6utft3fwo?password=8888 国产剧|香蜜沉沉烬如霜_119G \",\r\n      \"sw6utts3fwo?password=8888 国产剧|觉醒年代_86G \",\r\n      \"sw6ut8p3fwo?password=8888 国产剧|长安十二时辰_46G \",\r\n      \"sw6ut8j3fwo?password=8888 国产剧|你是我的荣耀_41G \",\r\n      \"sw6ujon3fwo?password=8888 国产剧|亲爱的，热爱的_ 59G\",\r\n      \"swz6lsc3fwo?password=8888 国产剧|幸福到万家_64G \",\r\n      \"swz6lqe3fwo?password=8888 国产剧|还珠格格1-3季全_141G \",\r\n      \"swzgdeo3h0m?password=zc39 国产剧|鬼吹灯全_225.05G \",\r\n      \"swz6liq3fwo?password=8888 国产剧|亮剑_35G \",\r\n      \"swz6lic3fwo?password=8888 国产剧|大宋少年志_139G \",\r\n      \"swz6l483fwo?password=8888 国产剧|卿卿日常_79G \",\r\n      \"swz6lkf3fwo?password=8888 国产剧|微微一笑很倾城_22G \",\r\n      \"swz6lmu3fwo?password=8888 国产剧|爱情公寓全 200G \",\r\n      \"swz6l5a3fwo?password=8888 国产剧|宸汐缘_96G \",\r\n      \"swz6lve3fwo?password=8888 国产剧|大明王朝1566_30G \",\r\n      \"swz6lew3fwo?password=8888 国产剧|河神_51G \",\r\n      \"swz6lar3fwo?password=8888 国产剧|大江大河_52G \",\r\n      \"swz6lpo3fwo?password=8888 国产剧|女心理师_68G \",\r\n      \"swz6lus3fwo?password=8888 国产剧|大明王朝1566_250G \",\r\n      \"swz6b2y3fwo?password=8888 国产剧|我在他乡挺好的_30G \",\r\n      \"swz6o6q3fwo?password=8888 国产剧|余罪1-2季全_19.5G \",\r\n      \"swz6ooq3fwo?password=8888 国产剧|士兵突击_45G \",\r\n      \"swhnmzr3fbs?password=la36 国产剧|铁齿铜牙纪晓岚4部\",\r\n      \"swz81yg364z?password=1168 国产剧|异人之下\",\r\n      \"swz0es93wrb?password=v944 国产剧|家有儿女\",\r\n      \"swz6oyp3fwo?password=8888 国产剧|天盛长歌_132G \",\r\n      \"swz6k9q3fwo?password=8888 国产剧|与君初相识·恰似故人归_101G \",\r\n      \"swz6doo3fwo?password=8888 国产剧|谁是凶手_18G \",\r\n      \"swh3t653h4y?password=o0c5 国产剧|神探狄仁杰5部全_373.33G \",\r\n      \"swhswjn33tq?password=h669 国产剧|康熙微服私访记全_107.35G \",\r\n      \"swn99u73z75?password=2228 国产剧|铁齿铜牙纪晓岚全_670.25G \",\r\n      \"swz0es93wrb?password=v944 国产剧|家有儿女_133.58G \",\r\n      \"swhij4d33k9?password=1234 国产剧|盗墓笔记_186.88G \",\r\n      \"swh3jay3nau?password=6969 国产剧|大宋提刑官全_100G\",\r\n      \"swhktfh3h4y?password=2582 国产剧|天下同心\",\r\n      \"swhzpi23z75?password=2268 国产剧|乡村爱情1-16部（全集）\",\r\n      \"swh4k3z3h0m?password=zc39 国产剧|少年杨家将\",\r\n      \"swhff9i3fbs?password=p8a5 国产剧|一起来看流星雨\",\r\n      \"swh7ggp3zjz?password=cf07 国产剧|快乐星球\",\r\n      \"swhli6a33k9?password=ebb9 电影|开心鬼合集_23.41T \",\r\n      \"swhsinu33k9?password=icf6 电影|黄飞鸿6部_183.92G \",\r\n      \"swhitph33k9?password=1234 电影|最佳拍档合集\",\r\n      \"swhsifr33k9?password=tbd7 电影|午夜凶铃美版_200.63G \",\r\n      \"swzg4tj3win?password=xf10 电影|陆小凤传奇合集  63.79g\",\r\n      \"swhsiw133k9?password=g287 电影|生化危机全七部_427.48G \",\r\n      \"swhk9m63h4y?password=2582 电影|特工狂花2:蜜桃杀机\",\r\n      \"swhkxlv3zrk?password=8013 电影|熊猫计划\",\r\n      \"swnd82q3zx1?password=ua89 动漫|奥特曼_1.1T \",\r\n      \"swhqu5z365x?password=ced1 动漫|喜羊羊与灰太狼_72.22G \",\r\n      \"swhbz3i36rn?password=1561 动漫|七龙珠合集_1.5T \",\r\n      \"swhnfz736i1?password=x7c3 动漫|秦时明月合集_346.07G \",\r\n      \"swhl9mh36l8?password=9527 动漫|海贼王合集_836.29G\",\r\n      \"swhwcgm3zz7?password=q920 动漫|精灵宝可梦_376.81G\",\r\n      \"swzxo933zrk?password=8023 动漫|哆啦A梦剧场版合集_123.08G \",\r\n      \"sw3x2pd33zy?password=xzpq 动漫|小猪佩奇_21.91G \",\r\n      \"swhzthm3h4y?password=sc91 动漫|铁甲小宝_99.86G \",\r\n      \"swnsdrm3h2m?password=fea2 动漫|火影忍者_455.42G \",\r\n      \"swho6r63h3u?password=w3f7 动漫|精灵宝可梦超梦的逆袭进化\",\r\n      \"swhzcfo363c?password=q641 动漫|蜡笔小新四季合集_238.46G \",\r\n      \"swzcq733zrk?password=8023 动漫|柯南＋_766.64G \",\r\n      \"swhsb0e33k9?password=j026 综艺|奔跑吧兄弟全_426.08G \",\r\n      \"swhsb0r33k9?password=tf76 综艺|极限挑战全_358.98G \",\r\n      \"swhsb0533k9?password=z118 综艺|青春环游记全_120.03G \",\r\n      \"swhsb0m33k9?password=bc87 综艺|王牌对王牌全_252.88G \",\r\n      \"swh6xne3nm7?password=h9c5 综艺|郭德纲相声_285.39G \",\r\n      \"swhl3kt3h9k?password=z833 综艺|赵本山小品_4.99G \",\r\n      \"swh7k293z1g?password=xd97 综艺|快乐大本营_851.82G \",\r\n      \"swh7dbg3z1g?password=z865 综艺|天天向上_851.05G \",\r\n      \"swz6sib3fwo?password=8888 精选|最强爽文短剧合集373部_332.78G \",\r\n      \"swzlcya3wsp?password=bab4 电影 \",\r\n      \"swzp25d3h9s?password=5089 演唱会原盘 \",\r\n      \"swz18wn3zh9?password=yf61 演唱会原盘  (备用)\",\r\n      \"sw6xz303321?password=6668 蓝光原盘电影\",\r\n      \"swzyiwq3wn9?password=x716 综合大合集2\",\r\n      \"swzyiww3wn9?password=w1e0 综合大合集1\",\r\n      \"swzyiwb3wn9?password=qfe8 综合大合集3\",\r\n      \"swz4wm23wsp?password=z1d9 欧美剧集原盘\",\r\n      \"swzywe13wn9?password=c318 已整理电视剧\",\r\n      \"swz5xxr3697?password=2618 刮削完电影\",\r\n      \"swzyzsy3ncb?password=5566 电视剧大包\",\r\n      \"swffzgu3w69?password=r7c7 顶级封装电影电视剧\",\r\n      \"swfl6lp3w30?password=l5b1 国漫更新中\",\r\n      \"swf3sko3nt3?password=e193 日漫更新中\",\r\n      \"swhnion3h4y?password=5296 港剧经典\",\r\n      \"swwhfxi3z12?password=c856 LGNB 邵氏合集\",\r\n      \"swz1x2e3h4y?password=k0f2 TVB ATV\",\r\n      \"swflvyt3w1n?password=n876 民国老电影\",\r\n      \"swwnlni3zpx?password=ayss 3D电影\",\r\n      \"swh26od3zpx?password=ayss MyTV\",\r\n      \"swh9jc03z5o?password=ayss JC音乐包\",\r\n      \"swfqm1i3fbs?password=xfd8 22部源码电视剧\",\r\n      \"swz0tp73h4y?password=z3a0 国产电视剧\",\r\n      \"swz93883nhj?password=sa53 豆瓣|TOP250电影\",\r\n      \"sw60fyp33eb?password=lcd6 豆瓣2022影视排行榜\",\r\n      \"sw6tco83hbe?password=v517 豆瓣2021影视排行\",\r\n      \"sw6plt23ncb?password=6666 美剧\",\r\n      \"swzqh673h4y?password=5296 抖音短剧\",\r\n      \"swzjxcp3wfa?password=of89 日韩剧\"\r\n    ],\r\n    \"quark\": [\r\n      \"self 我的夸克网盘\",\r\n      \"0edce35e6c92 2025年豆瓣榜单电影\",\r\n      \"b5e0194c920e 2020-2025全球电影票房榜单\",\r\n      \"a632967760cf 电影|合集|以ABCD开头合集\",\r\n      \"2f59bb5d96b9 电影|合集|以EFGH开头合集\",\r\n      \"50828c368def 电影|合集|以IJKL开头合集\",\r\n      \"e07e26aecc08 电影|合集|以MNOP开头合集\",\r\n      \"0536a38a356e 电影|合集|以QRST开头合集\",\r\n      \"e273ef697403 电影|合集|以UVWX开头合集\",\r\n      \"c8ac6c88e5d8 电影|合集|以YZ开头合集\",\r\n      \"49ab75d52e00 电影|合集|以数字开头合集\",\r\n      \"5699112ad0d0 IMDb TOP250\",\r\n      \"5432beae4f1a 电影|韩国R级\",\r\n      \"7582d158acd2 香港邵氏电影4K\",\r\n      \"91853e2d6bd5 天天短剧库\",\r\n      \"dc19846121a3 美剧千部\",\r\n      \"ec0b22abf073 国漫在更\",\r\n      \"e9d55083570d 日本动漫\",\r\n      \"cdb988c079bf 3D电影合集\",\r\n      \"c314b9f2caad 日韩剧专区\",\r\n      \"125f7edda62c 韩国历年精品164合集\",\r\n      \"a13811c8933c 热播韩剧合集1\",\r\n      \"29477824a292 热播韩剧合集2\",\r\n      \"2e343ad9b5ff 热播韩剧3\",\r\n      \"a13811c8933c 热播韩剧4\",\r\n      \"39e37113cd39 全球电影排行榜\",\r\n      \"4a3363bfe8ab 战争电影合集\",\r\n      \"cd4c5ac7e830 电视剧|已完结|数字开头\",\r\n      \"d19c4ebe1ff7 电视剧|已完结|豆瓣评分9.0以上国产剧\",\r\n      \"e1b2ba8b6d6c 电视剧|已完结|首字母ABCD\",\r\n      \"166fa0a7ca6f 电视剧|已完结|首字母EFGH\",\r\n      \"37a92c0b7f10 电视剧|已完结|首字母IJKL\",\r\n      \"fb3386e42af2 电视剧|已完结|首字母NMOP\",\r\n      \"46ce214f4ed7 电视剧|已完结|首字母QRST\",\r\n      \"fe4681d7fb43 电视剧|已完结|首字母UVWX\",\r\n      \"8d65e885b059 电视剧|已完结|首字母YZ\",\r\n      \"8794f9e80e3f 金庸电视剧合集\",\r\n      \"d2dfa32647f6 音乐|书香音乐世纪典藏\",\r\n      \"2b4978213b29 音乐|古典音乐精选合集\",\r\n      \"651e5fa93057 音乐|大自然音乐系列合集\",\r\n      \"12848381dce1 音乐|纯音乐合集\",\r\n      \"805d76a08063 音乐|车载无损环绕音效音乐合集\",\r\n      \"d1a0b7046b20 音乐|震撼心灵的史诗音乐合集\",\r\n      \"3ad19b8e04bb 蓝光演唱会\",\r\n      \"e827264ea453 小品相声|小品大合集\",\r\n      \"d8b4a584fd1a 小品相声|小品纯享合集\",\r\n      \"885fd4ba2d92 每日短剧更新\",\r\n      \"4d4073aed396 4k横屏短剧\",\r\n      \"047991d5955e 经典剧集\",\r\n      \"9ebb62b93194 2023-2024跨年晚会合集\",\r\n      \"29ceb99d3e2c 宫崎骏1~28部合集\",\r\n      \"1b68c6d17a7d 适合孩子看的纪录片合集\",\r\n      \"2531b942b775 家长应该陪孩子看的100部纪录片\",\r\n      \"08ddb0fbfb86 儿童学生纪录片合集\",\r\n      \"787e12587d10 央视力荐纪录片合集\",\r\n      \"34146f58628d 迪士尼系列动画139部\",\r\n      \"9772a5fcdb00 人人影视全站电影合集600部\"\r\n    ],\r\n    \"uc\": [\r\n      \"self 我的UC网盘\",\r\n      \"c0503fdee6644 2024最新精整豆瓣TOP250部\",\r\n      \"391b86c09cd24 2023日剧\",\r\n      \"21f04a22052f4 2023韩剧\"\r\n    ],\r\n    \"tianyi\": [\r\n      \"self 我的189网盘 0\",\r\n      \"2yQ3qiFZFzAb?pwd=bzp0 4KHDR电影总合集1\",\r\n      \"RvmY7ruMRNfm?pwd=8y5e 4KHDR电影总合集2\",\r\n      \"VNFbEfmee26v?pwd=83ir 4KHDR电影总合集3\",\r\n      \"A3yu2avyyyua?pwd=7c7f 4KHDR电影总合集5\",\r\n      \"UjqeEziEjqMn?pwd=u26b 4KHDR电影总合集9\",\r\n      \"Uj6fia2iqq6v?pwd=7ty7 4KHDR电影总合集11\",\r\n      \"uURbMvvmaQJ3 蓝光影剧合集[beAst]兽组十年站庆_3.52TB\",\r\n      \"YRBrquFFnQr2 海绵电影iso|周星驰蓝光原盘46部\",\r\n      \"fQBzQrz2m2am 海绵电影iso|成龙65部\",\r\n      \"mMzuMnMJ3yUr 海绵电影iso|星际旅行1-10\",\r\n      \"ZziMbij67jui 海绵电影iso|死亡笔记.真人版1-4\",\r\n      \"MzQzE32Irqei 海绵电影iso|死亡笔记.真人版1-4\",\r\n      \"MJjimuZzemqi 海绵电影iso|致命弯道1-7\",\r\n      \"FV7J3a7JvyM3 海绵电影iso|十一罗汉+十二罗汉+十三罗汉\",\r\n      \"BzieyyuIR7ne 海绵电影iso|白蛇1-3\",\r\n      \"RZjuYjRZFzAj 海绵电影iso|冰川时代1-5\",\r\n      \"euaqAreaUb2u 海绵电影iso|虎胆龙威1-5\",\r\n      \"VFfYryfQzABb 海绵电影iso|电锯惊魂1-9\",\r\n      \"IRRJRfaAj6be 海绵电影iso|指环王1-3||\",\r\n      \"INZBFzRVBRzy 海绵电影iso|指环王1-3|2\",\r\n      \"ZJnmAjNj2ymu 海绵电影iso|指环王1-3|3\",\r\n      \"AZ3If2MZbiui 海绵电影iso|致命武器1-4|1\",\r\n      \"jQzuaeqyUjm2 海绵电影iso|致命武器1-4|2\",\r\n      \"VJVBF3qUria2 海绵电影iso|致命武器1-4|3\",\r\n      \"eA7NzamQFzEn 海绵电影iso|致命武器1-4|4\",\r\n      \"J3Qra2qyMF7z 海绵电影iso|机器战警1-3|1\",\r\n      \"2URjUn2quqY3 海绵电影iso|机器战警1-3|2\",\r\n      \"VVrAfurUjIZj 海绵电影iso|机器战警1-3|3\",\r\n      \"MRVnuaqyQFv2 海绵电影iso|死亡飞车1-4\",\r\n      \"UFF3euEzQNfe 海绵电影iso|王家卫|东邪西毒\",\r\n      \"eMJv6vim6N32 海绵电影iso|王家卫|2046\",\r\n      \"fyiMBrm2QfM3 海绵电影iso|王家卫|阿飞正传\",\r\n      \"Vj63UvjQbYbu 海绵电影iso|王家卫|堕落天使\",\r\n      \"2qA3IbRR7vmq 海绵电影iso|王家卫|重亲森林\",\r\n      \"mAJria7Nv2qi 海绵电影iso|王家卫|春光乍泄\",\r\n      \"ANb6Jb3IJJ7r 海绵电影iso|王家卫|旺角卡门\",\r\n      \"6jErE3IVjMjm 海绵电影iso|王家卫|花样年华\",\r\n      \"3INZJreQnMre 海绵电影iso|王家卫|一代宗师\",\r\n      \"AjuYbiqi2AJr 吉卜力工作室25部动漫合集\",\r\n      \"uUr2qeqieQ3e 国内各大制片厂电影合集\",\r\n      \"fuiaAfVfmuUz 四大名著合集\",\r\n      \"ZJZVz2fu2uEj?pwd=in91 漫威宇宙合集\",\r\n      \"ZvqQryJ73QJf 加勒比海盗合集\",\r\n      \"eeUnuuaYb22e 生化危机合集\",\r\n      \"RJZr6b2e6BV3 海绵演唱会iso|滨崎步|2014巡回演唱会\",\r\n      \"vei6zaiQjQFf 海绵演唱会iso|滨崎步|出道21周年\",\r\n      \"VvyYNjRbIJju 海绵演唱会iso|滨崎步|午夜马戏团2015\",\r\n      \"fuqY3uZZZJJz 海绵演唱会iso|滨崎步|2016\",\r\n      \"6j2INfQbAfQr 海绵演唱会iso|滨崎步|2012巡回演唱会\",\r\n      \"qyiYRrjqeAja 海绵演唱会iso|滨崎步|2009巡回演唱会\",\r\n      \"m6bMb2niMfqu 海绵演唱会iso|滨崎步|2016日本巡回演唱会1\",\r\n      \"q6NJzejYNBBv 海绵演唱会iso|滨崎步|2016日本巡回演唱会2\",\r\n      \"RBRn6rvAriMr 海绵演唱会iso|滨崎步|2016日本巡回演唱会3\",\r\n      \"yuYbai7fuMbe 海绵演唱会iso|滨崎步|AOne2015\",\r\n      \"3muYfm2u6nye 海绵演唱会iso|滨崎步|CoLOURS2014\",\r\n      \"EJFnYzmmimyu 海绵演唱会iso|滨崎步|出道15周年\",\r\n      \"ZrmIvqZ36jEj 海绵演唱会iso|滨崎步|2008-2009信念倒计时演唱会\",\r\n      \"QVnea2FfaEfm 海绵演唱会iso|滨崎步|2009-2010跨年演唱会\",\r\n      \"yE7ZZrVB3MZv 海绵演唱会iso|滨崎步|2011迷你专辑\",\r\n      \"77vEzm7bqUBb 海绵演唱会iso|滨崎步|摇滚马戏团2010\",\r\n      \"FFj2Uf7za6nu 海绵演唱会iso|许巍|2015此时此刻演唱会LIVE纪录辑\",\r\n      \"Yveya2UBrE3y 海绵演唱会iso|王菲|2016幻梦一场\",\r\n      \"YruMnybUFjai 海绵演唱会iso|张震岳|2014破浪演唱会\",\r\n      \"6JVviyJrYNru 海绵演唱会iso|周杰伦|2010超时代世界巡回演唱会\",\r\n      \"eUjEF3MRbeum 海绵演唱会iso|周杰伦|2013-3015魔天伦世界巡回演唱会\",\r\n      \"RNJn6fA7zEje 海绵演唱会iso|周杰伦|2016地表最强巡回演唱会\",\r\n      \"3AVbIn2UJJR3 海绵演唱会iso|蔡依林|2015play世界巡回演唱会\",\r\n      \"vMNBJjiYRFrq 海绵演唱会iso|刘德华|2007完美世界香港红馆\",\r\n      \"fUZNnimA7vmi 海绵演唱会iso|刘德华|2010震撼红馆跨年演唱会\",\r\n      \"euyuI3AvIZZj 海绵演唱会iso|张学友|2010私人角落迷你音乐会\",\r\n      \"yM3UvqnQfeqq 海绵演唱会iso|张学友|二分之一\",\r\n      \"6nyE73zuEvue 海绵演唱会iso|张学友|2018醒着做梦\",\r\n      \"EVjyIf7byy6v 海绵演唱会iso|张学友|光年世界巡回演唱会07香港站\",\r\n      \"ZnQFnanuUZBv 海绵演唱会iso|郭富城|2008舞林正传\",\r\n      \"a6nmaajeaENn 海绵演唱会iso|郭富城|2013世界巡回香港站\",\r\n      \"2aAnQznm63Iz 海绵演唱会iso|容祖儿|2010演唱会\",\r\n      \"QjyMvqeEZfIn 海绵演唱会iso|容祖儿|2013演唱会\",\r\n      \"N7NFJ3EJzIJj 海绵演唱会iso|容祖儿|2017演唱会1\",\r\n      \"jUZr6rYBrmeq 海绵演唱会iso|容祖儿|2017演唱会2\",\r\n      \"JJBvU3bEJRjy 海绵演唱会iso|容祖儿|2015演唱会\",\r\n      \"rYnyIjr2mu2m 海绵演唱会iso|容祖儿|2015演唱会\",\r\n      \"riUz6jV3E32y 海绵演唱会iso|容祖儿|2009黄金十年\",\r\n      \"auiEn22Mfa6r 海绵演唱会iso|周慧敏|2018出道30周年演唱会\",\r\n      \"77r6jmEbEf2u 海绵演唱会iso|周慧敏|2018出道30周年演唱会\",\r\n      \"IFzMBvAFvEbu 海绵演唱会iso|周慧敏|2011出道25周年演唱会\",\r\n      \"bMbMRb73qui2 海绵演唱会iso|郑秀文|Gig演唱会\",\r\n      \"N7J77jNZ7nEv 海绵演唱会iso|郑秀文|2015演唱会\",\r\n      \"QruEjmvqAzie 海绵演唱会iso|郑秀文|2016演唱会\",\r\n      \"JvuMRzZRFr6n 海绵演唱会iso|郑秀文|2007演唱会\",\r\n      \"B7rQfmimuERf 海绵演唱会iso|郑秀文|2009世界巡回香港站\",\r\n      \"UbI7Znr2MJNj 海绵演唱会iso|郑秀文|2019世界巡回演唱会4k\",\r\n      \"aQf6raIFNfye 海绵演唱会iso|叶倩文|2012完全是你演唱会\",\r\n      \"UVnQvq3InMb2 海绵演唱会iso|许志安|2015演唱会\",\r\n      \"iEJNzaIf6Rfe 海绵演唱会iso|许志安|2011红磡25周年\",\r\n      \"bYB7BfzAJFz2 海绵演唱会iso|林峯|2016演唱会1\",\r\n      \"3Qj2uyveEvq2 海绵演唱会iso|林峯|2016演唱会2\",\r\n      \"6JNVBvFVfmIn 海绵演唱会iso|李克勤||2005-2006演奏厅1\",\r\n      \"73AZFbZRvARb 海绵演唱会iso|李克勤|2005-2006演奏厅2\",\r\n      \"uuM7raZfA732 海绵演唱会iso|久石让|武道馆\",\r\n      \"Azmei2vmyaea 海绵演唱会iso|陈洁仪X赵增熹\",\r\n      \"6NzqaqbEvqam 海绵演唱会iso|陈洁丽\",\r\n      \"VZBbEvAFnm22 海绵演唱会iso|罗志祥|2014极限拼图\",\r\n      \"bq6732JjqQF3 海绵演唱会iso|苏打绿|2015故事未了\",\r\n      \"BriA73jIzmM3 海绵演唱会iso|苏打绿|2013当我们一起走过演唱会\",\r\n      \"MryIRnURjuQn 海绵演唱会iso|林子祥|40周年演唱会2016\",\r\n      \"FbeaeeuqmuMn 海绵演唱会iso|林子祥|2013林子祥&赵增熹演唱会\",\r\n      \"uYnqIneI7Z7z 海绵演唱会iso|林子祥|2010音乐会\",\r\n      \"VNjyMnzA3uQj 海绵演唱会iso|张敬轩|2011交响音乐会\",\r\n      \"auEBzaeeyEji 海绵演唱会iso|张敬轩|2009音乐会\",\r\n      \"f2AjEjZVnqYv 海绵演唱会iso|张敬轩|2008演唱会\",\r\n      \"niu63iAjEzya 海绵演唱会iso|田馥甄|2017演唱会\",\r\n      \"YfI3MzvYBJ3u 海绵演唱会iso|2013宝丽金群星永恒金曲\",\r\n      \"BfUBNnRJN7fa 海绵演唱会iso|2012浮想联翩群星追忆张国荣演唱会\",\r\n      \"36BV7ruauiUf 海绵演唱会iso|周华健|2015世界巡回台北站\",\r\n      \"qE32yy2UJFja 海绵演唱会iso|温拿乐队|2016演唱会1\",\r\n      \"yMJvmuNVVFFf 海绵演唱会iso|温拿乐队|2016演唱会2\",\r\n      \"3IBjInVNz6ji 海绵演唱会iso|张信哲|2016还爱光年演唱会\",\r\n      \"naEn2qq6NzYz 海绵演唱会iso|谭咏麟&杜丽莎\",\r\n      \"ZJ3ue2Z3QbYr 海绵演唱会iso|邓紫棋|2013世界巡回演唱会\",\r\n      \"iu2uem2A3IFj 海绵演唱会iso|邓紫棋|红馆演唱会2011\",\r\n      \"IFBNVv7biU7z 海绵演唱会iso|李知恩|2019巡回演唱会1\",\r\n      \"U3YBzmInUfyy 海绵演唱会iso|李知恩|2019巡回演唱会2\",\r\n      \"zmMvmiMZj2Az 海绵演唱会iso|林俊杰|实验专辑-和自己对话录音纪实\",\r\n      \"mQzqIvbeUV7n 海绵演唱会iso|卫兰\",\r\n      \"UjUzmemM3aay 海绵演唱会iso|巫启贤\",\r\n      \"aEvMzeJVBBBr 海绵演唱会iso|林宥嘉|神游世界巡回演唱会\",\r\n      \"mamE7bZBFjuy 海绵演唱会iso|宝儿|2022出道20周年\",\r\n      \"e2Ajae6JriIz 海绵演唱会iso|宋祖英|台北小巨蛋\",\r\n      \"n63INvQbmqua 海绵演唱会iso|宋祖英|肯尼迪演唱会\",\r\n      \"IFjQJzBJNB7f 海绵演唱会iso|宋祖英|北京鸟巢演唱会\",\r\n      \"rMB3Y3jiUzyi 海绵演唱会iso|侧田|2011演唱会\",\r\n      \"QJziQnZRFzAf 海绵演唱会iso|侧田|2015世界巡回\",\r\n      \"mE3EFnIB3Iza 海绵演唱会iso|泳儿|2015音乐会\",\r\n      \"NZVraevMnABb 音乐MV合集\"\r\n    ],\r\n    \"baidu\": [\r\n      \"self 我的网盘\",\r\n      \"1e7s-XDuJlqG-IesgY3Vt5Q?pwd=x6l4 周星驰电影合集\"\r\n    ],\r\n    \"ali\": [\r\n      \"self 我的阿里云盘\",\r\n      \"ZHNChQfiPfk 杜比视界电影\",\r\n      \"ZxRudjQ7K4Z 豆瓣合集\",\r\n      \"WqpSshkZP9g 电视剧合集\",\r\n      \"34FaPgEbQiE 国内电影\",\r\n      \"LcGEpX8MuzL 国港台\",\r\n      \"ZBjz5uFeY2r 电影合集\"\r\n    ],\r\n    \"xl\": [\r\n      \"self 我的迅雷雲盤\",\r\n      \"VNtvAKt46LkL5HXzOGw1OhhHA1?pwd=qn2k 各种合集\",\r\n      \"VNu22M0Lkd1GzGRktC9YLQ0fA1?pwd=943q 林正英合集\",\r\n      \"VNtVxvIpRR1LYN6BtHxCwmmYA1?pwd=syeg 收藏合集\",\r\n      \"VNs3KL3u_4Yh2EotZWMw4hOmA1?pwd=728h 老片合集\",\r\n      \"VNs0v1jB4fx7bhj6UBdfphwNA1?pwd=bc78 经典电影\",\r\n      \"VNg6eg34ncoRGHp98SBeYRUmA1?pwd=ywp2 刘德华高清电影电视剧全集\",\r\n      \"VNg6YRPKiFWtWRrEfTcmpo4nA1?pwd=3dk6 李连杰电影合集\",\r\n      \"VNg6af5Yu4IVpCplLZEXpTCHA1?pwd=e3tk 周星驰电影合集\",\r\n      \"VNu22JWn2N-7757N4io8DLkKA1?pwd=xhk9 周星驰合集2\",\r\n      \"VNg6ZDjEu4IVpCplLZEXovZMA1?pwd=i83r 成龙电影合集\",\r\n      \"VNg6aYN6S67q560x6uBmiTxGA1?pwd=vcff 金庸武侠作品电视剧版合集\",\r\n      \"VNgOl6jLwFWEAL3PSyCmyc9vA1?pwd=z3jn 邵氏电影合集中文字幕\",\r\n      \"VNfYsaHU3GXpR3Wc6X2vLDRXA1?pwd=k327 1962-2015[欧美]\",\r\n      \"VNgOliKdkJeHX8To1KuRhkabA1?pwd=8dfq 电影合集\",\r\n      \"VNgOnbo2VGbPDhR48Bgvh0GMA1?pwd=n59u TVB电视剧\",\r\n      \"VNgOkmDE9KxEdCnfuqBq-nh6A1?pwd=nr2b 豆瓣电影合集\",\r\n      \"VNfGhoL9ptGD3gtENXxflDZ6A1?pwd=4a3t 5TB精选迅雷云盘资源\",\r\n      \"VNg9Y19oPimZP2d2xRhFUkQ6A1?pwd=nr2c 中国电视剧合集\",\r\n      \"VNs0vtj0S6GeLZ_M9zh8Fs1WA1?pwd=uq2z 电视剧合集\",\r\n      \"VNs0wL86h6z3z_UlnNmxvIQ1A1?pwd=fa32 GREENOTEA电影合集\",\r\n      \"VNn9bR31HNQyvE5d2_hIx9L5A1?pwd=hc82 最新影视资源实时同步更新\",\r\n      \"VNjwyIJVrUPzmOwSA07z6EP1A1?pwd=a84q 抖音收费短剧合集\",\r\n      \"VNobLgTTNDU7zYgxPhLuKijcA1?pwd=2377 500首欧美音乐\",\r\n      \"VNo1oMjVjPszD74r4mLwJLFLA1?pwd=iurg  YYDS电影\",\r\n      \"VNo1oVZiQXQ7pJ_0gz9SLhBqA1?pwd=5zd2  YYDS动漫\",\r\n      \"VNo1oFFwi7Wtop60Zlxpbw4_A1?pwd=u5td  YYDSVIP剧集\",\r\n      \"VNhbCjlgZ3DIeMlZIol3yY6OA1?pwd=bwa7  282T迅雷\",\r\n      \"VNoe_A1poPnMYmxM4onfBTy7A1?pwd=p6h8  YYDSVIP总合集\",\r\n      \"VNpCpq_W7M81Prrn0KMUipvxA1?pwd=czi4 2023电影合集汇总链接\",\r\n      \"VNpCmd4QUtR3JZJc9R1qLtmDA1?pwd=asye  超强~邵氏电影合集（744部）\",\r\n      \"1OQgTMY2XjPiEAb-soW3FdQ?pwd=oapb  最新最全网课合集\",\r\n      \"VNpCmj7Vk1r9OGQU6wiYL7RSA1?pwd=fuhb 漫威经典电影合集（98部）\",\r\n      \"VNpCphqG6zbpw9KckYlOxyolA1?pwd=bc2j 抖音神曲\",\r\n      \"VNpCmPTmpOfcmRT0e2h3CTRvA1?pwd=z9ui  玄学古籍400G合集及时保存🔥🔥\",\r\n      \"1kfXI4zHHIx7Pw-2H7eTWGA?pwd=it44  中医视频\",\r\n      \"VNlgS-fo4ZYTUpq0twplYM7bA1?pwd=as3s  迅雷牛逼\",\r\n      \"VNjXxy5PPxivosg_dr-grpanA1?pwd=2dyc 2023电影合集\",\r\n      \"VNlkVsL77vRpuPY2FKkcZqlvA1?pwd=yrkf Tacit0924-推荐电影\"\r\n    ],\r\n    \"guangya\": [\r\n      \"self 我的网盘\",\r\n      \"https://www.guangyapan.com/s/1911784669796253756_aeXXmQh3mcEVHPHX 合集\"\r\n    ],\r\n    \"pan123\": [\r\n      \"self 我的123网盘 0\",\r\n      \"Pn6Ajv-saazh 短剧\",\r\n      \"Pn6Ajv-255ih 电影\",\r\n      \"IpPUVv-4cCj?pwd=dNQN iso原盘|浪客剑心合集\",\r\n      \"IpPUVv-2INj?pwd=JMYP REMUX电影|诺兰合集\",\r\n      \"IpPUVv-rJNj?pwd=JMYP REMUX剧集|黑道家族\",\r\n      \"IpPUVv-5FNj?pwd=JMYP REMUX剧集|国土安全\",\r\n      \"IpPUVv-jFNj?pwd=JMYP REMUX剧集|兄弟连\",\r\n      \"IpPUVv-UgNj?pwd=JMYP REMUX剧集|行尸走肉系列官方版\"\r\n    ]\r\n  }\r\n}",
+      "jar": "https://movie.66608880.xyz/tvbox/pkg/%E4%B8%89%E5%90%88%E4%B8%80%E6%96%B0%E7%89%88%28sun%2Beasy%2Bwmz%29/jar/moyu_live.jar"
     },
     {
       "key": "小丑",
@@ -1023,139 +1048,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "夸克网盘",
-      "name": "🗂️我的丨夸克网盘",
-      "type": 3,
-      "api": "csp_PanQuark",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "UC网盘",
-      "name": "🗂️我的丨UC网盘",
-      "type": 3,
-      "api": "csp_PanUC",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "百度网盘",
-      "name": "🗂️我的丨百度网盘",
-      "type": 3,
-      "api": "csp_PanBaidu",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "光鸭网盘",
-      "name": "🗂️我的丨光鸭网盘",
-      "type": 3,
-      "api": "csp_PanGuangya",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "迅雷云盘",
-      "name": "🗂️我的丨迅雷云盘",
-      "type": 3,
-      "api": "csp_PanXunlei",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "天翼云盘",
-      "name": "🗂️我的丨天翼云盘",
-      "type": 3,
-      "api": "csp_PanTianyi",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "123云盘",
-      "name": "🗂️我的丨123云盘",
-      "type": 3,
-      "api": "csp_Pan123",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "阿里云盘",
-      "name": "🗂️我的丨阿里网盘",
-      "type": 3,
-      "api": "csp_PanAli",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "115网盘",
-      "name": "🗂️我的丨115网盘",
-      "type": 3,
-      "api": "csp_Pan115",
-      "searchable": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "本地",
-      "name": "🎬本机｜文件播放",
-      "type": 3,
-      "api": "csp_LocalFile",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "ACFun",
       "name": "ACFun",
       "type": 3,
@@ -1277,7 +1169,7 @@
     },
     {
       "key": "hongguo_sdk_jar",
-      "name": "🍎红果短剧",
+      "name": "🍎红果短剧①",
       "type": 3,
       "api": "csp_HongGuo",
       "searchable": 1,
