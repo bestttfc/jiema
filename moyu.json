@@ -98,6 +98,28 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
+      "key": "Ljzx",
+      "name": "🥹┆泪鉴┆真心",
+      "type": 3,
+      "api": "csp_Ljzx",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "AUsWSgff0c6jGae+DgzzrmL//T66h91EuWGeO2eAjxTC4zw50+fc/T1SHcunSgUFNYfwXhPw+14787BJRcckMPcqwbeMD9xTIseUaFie7tBlZl2UtBVCju9AR5AoYXT7uCaoi3Ec33fOBvxVJp12mJE=",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "Hzby",
+      "name": "❄️┆寒知┆别意",
+      "type": 3,
+      "api": "csp_Hzby",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "ASxSYnWsH5Dx+2covLn5QUPBc/JnQIotnhkD5FZxqZyhDZO3lWqWO3wHPzcw2TqwLwZiLvCsinvSSrUhBw4VkiveDqDO4PnMsMpT0LpmisMiBnhsfErM9RbPRyl/wlnhZNBgeslnK9dW2tctPy9x/aFoVE2unNBBxlIA62YfVtUvDCRK8Z+dCwxE8zAvE1024Q==",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
       "key": "Wogg",
       "name": "👽️┆玩偶┆4K",
       "type": 3,
@@ -132,21 +154,37 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "泡沫",
-      "name": "🫧┆泡沫┆4K",
+      "key": "yezi",
+      "name": "🥥┆椰子┆4K",
       "type": 3,
-      "api": "csp_Pomo",
+      "api": "csp_YeZi",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 0,
       "ext": {
-        "site": [
-          "https://pomo.mom",
-          "https://pomo4k.mom",
-          "https://www.omo1.cc",
-          "https://www.omo2.cc",
-          "https://www.omo3.cc"
-        ]
+        "host": "https://yezi1.xn--vhq504a1oxpsijky.com",
+        "search_domain": "https://yezi2.xn--vhq504a1oxpsijky.com"
       },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "youzitv",
+      "name": "🍊┆青柚┆4K",
+      "type": 3,
+      "api": "csp_QingYou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "qingyundu",
+      "name": "⛵┆云帆┆4K",
+      "type": 3,
+      "api": "csp_YunFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
@@ -194,16 +232,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "huisong",
-      "name": "🌫┆灰松┆4K",
-      "type": 3,
-      "api": "csp_HuiSong",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
       "key": "XieHui",
       "name": "🫖┆歇会┆4K",
       "type": 3,
@@ -226,17 +254,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "TangPing",
-      "name": "🛋️┆躺平┆4K",
-      "type": 3,
-      "api": "csp_TangPing",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AWDhbWz6wW1X+XkZpL+oN0gooD6VYUohq7+32PfM0JXQQala3fUGH4UADEGrckRqPZRqsn7Sh79MVhn/eRT0S9I=",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
       "key": "LaiChuang",
       "name": "🛏️┆赖床┆4K",
       "type": 3,
@@ -245,17 +262,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "AcRMLOkbSszFZcbXtk/8kcAiTOVDGD2UxZDfACqNidMMREoLgJlpkQZbmZ6jlyAL/bX6XyPbzNDgakv2QTO9ZRQ=",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
-      "key": "bandeng",
-      "name": "🪑┆板凳┆4K",
-      "type": 3,
-      "api": "csp_BanDeng",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AR02ylZN5Zg4+wZ9ozf4TY9gYIlRulspRpnMOL7IjuBteF28B2fs/k96HiraTmA+Cr0JzK16OwuwVW+wfoyviMo=",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
@@ -297,6 +303,14 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
+      "key": "长泽",
+      "name": "🏞️┆长泽┆4K",
+      "type": 3,
+      "api": "csp_App88",
+      "ext": "AYjLijq6Iw9TrjQJi8/j1v+YBlyQabeiQYaXQjXIt1GkL5GqD6f6QX5fnqkA9Pll6qTG2FV20Z61zeiptzlH00/BgT9JYup7LnRwg5rsfvad",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
       "key": "拼图",
       "name": "🧩┆拼图┆4K",
       "type": 3,
@@ -309,36 +323,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "嗑剧",
-      "name": "🍿┆嗑剧┆4K",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "AZBoM77+RGJmbpxUEbgaZZyGV1wB+tNpE6BB5X235zokQKOVzoS2fwYe6Itt5kQh1cdQtU7GDcur9XBtEdU9IgGtU2IOUx3MMpFbegjzQVqn",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
-      "key": "凝光",
-      "name": "✨┆凝光┆4K",
-      "type": 3,
-      "api": "csp_NiuLai",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "ATAbXJB1jetzuf6LLL3U/6rkkLeXB/R13wZHyAZpDHFL8K1E1VSV3g2x+Soh1fqbQvkJF+7No+FcJtn8RcQOqgIwheOyXdRlJwXxMrO+wBv7qQlqmnbJiylTm1EEzBjzTg==",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
-      "key": "长泽",
-      "name": "🏞️┆长泽┆4K",
-      "type": 3,
-      "api": "csp_App88",
-      "ext": "AYjLijq6Iw9TrjQJi8/j1v+YBlyQabeiQYaXQjXIt1GkL5GqD6f6QX5fnqkA9Pll6qTG2FV20Z61zeiptzlH00/BgT9JYup7LnRwg5rsfvad",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
       "key": "云岫",
       "name": "⛰️┆云岫┆4K",
       "type": 3,
@@ -347,6 +331,26 @@
       "filterable": 1,
       "changeable": 0,
       "ext": "AbUdOHO0/FwNUT1oLFDxkg8em5u5vecnExPH0oxblPs7gYcb/wP7HhYlw6t/I3GADr+9DMVOy2SGCU9q6VRZgG2IdL2F4qgbFBKPnemv9pu4",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "Guazi",
+      "name": "🍉┆瓜子┆影视",
+      "type": 3,
+      "api": "csp_Guazi",
+      "searchable": 1,
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://api.anctjd.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
@@ -374,26 +378,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "huahuo",
-      "name": "🎆┆花火┆APP",
-      "type": 3,
-      "api": "csp_HuaHuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
-      "key": "liubai",
-      "name": "📄┆留白┆APP",
-      "type": 3,
-      "api": "csp_LiuBai",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
       "key": "Rebo",
       "name": "🍓┆热播┆APP",
       "type": 3,
@@ -404,6 +388,26 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "huahuo",
+      "name": "🎆┆花火┆APP",
+      "type": 3,
+      "api": "csp_HuaHuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "tanju",
+      "name": "🎞️┆寻影┆APP",
+      "type": 3,
+      "api": "csp_XunYing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
@@ -448,14 +452,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "枕霜",
-      "name": "❄️┆枕霜┆APP",
-      "api": "csp_AppUn",
-      "type": 3,
-      "ext": "AeASErCSJMOF0Xw9PHcqtmQvxLPeMiNHsgYcOpoJv+QPkoHD5GuWi8qUxUoUCl2NSqJbO6K8lTKZy/cndbjKkRS76f938JemWIYW4wTrTb19",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
       "key": "南枝",
       "name": "🌳┆南枝┆APP",
       "api": "csp_AppUn",
@@ -489,27 +485,30 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
+      "key": "泡沫",
+      "name": "🫧┆泡沫┆4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom",
+          "https://pomo4k.mom",
+          "https://www.omo1.cc",
+          "https://www.omo2.cc",
+          "https://www.omo3.cc"
+        ]
+      },
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
       "key": "KZN",
       "name": "😋┆指南┆4K",
       "type": 3,
       "api": "csp_KZN",
       "searchable": 1,
       "changeable": 1,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
-      "key": "SeedHub",
-      "name": "🌱┆Seed┆4K",
-      "type": 3,
-      "api": "csp_SeedHub",
-      "searchable": 1,
-      "ext": {
-        "site": [
-          "https://seedog.cc",
-          "https://seeduck.cc",
-          "https://hubdog.cc"
-        ]
-      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
@@ -767,22 +766,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
-      "key": "Guazi",
-      "name": "🍉┆瓜子┆影视",
-      "type": 3,
-      "api": "csp_Guazi",
-      "searchable": 1,
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com"
-        ]
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
-    },
-    {
       "key": "TvDy",
       "name": "👼┆天堂┆影视",
       "type": 3,
@@ -856,6 +839,20 @@
       "changeable": 1,
       "filterable": 1,
       "ext": "AV/UygNtgwmTpZbIyKVEBdpJ4872Ccpxu/cZ2/maJ40kzFNmwRLYY1O27iGT9xQYtOU1sPTJCwvJ6l9TNbm/wPw=",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
+    },
+    {
+      "key": "nivii",
+      "name": "🐳┆星鲸┆动漫",
+      "type": 3,
+      "api": "csp_XingJing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "mimo": "",
+        "custom": ""
+      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/moyu.jar"
     },
     {
