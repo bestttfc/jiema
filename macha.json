@@ -131,6 +131,13 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "OKEmby_py",
+      "name": "O K 公益",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/OKEmby.py",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "api": "csp_Tencent",
       "filterable": 1,
       "key": "tencent",
@@ -171,19 +178,12 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "哔哩YS",
-      "name": "哔哩视频",
+      "key": "移动",
+      "name": "移动云盘",
       "type": 3,
-      "api": "csp_BiliYS",
+      "api": "csp_YiDong4K",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
-      "ext": {
-        "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
-      },
-      "style": {
-        "type": "rect"
-      },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -505,6 +505,15 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
+      "key": "网盘短剧",
+      "name": "免登短剧",
+      "type": 3,
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm-coder/a/main/py/wpwxdj.py",
+      "searchable": 1,
+      "changeable": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
+    },
+    {
       "key": "hgdj_py",
       "name": "红果备用",
       "type": 3,
@@ -587,7 +596,7 @@
     },
     {
       "key": "糖豆",
-      "name": "糖豆广场舞",
+      "name": "糖豆舞蹈",
       "type": 3,
       "api": "csp_TangDou",
       "searchable": 1,
@@ -621,51 +630,10 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "小学课堂",
-      "name": "小学｜课堂",
+      "key": "zhjy_py",
+      "name": "智慧教育",
       "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "type": "小学课堂"
-      },
-      "style": {
-        "type": "rect"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "初中课堂",
-      "name": "初中｜课堂",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "type": "初中课堂"
-      },
-      "style": {
-        "type": "rect"
-      },
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
-      "key": "高中课堂",
-      "name": "高中｜课堂",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": {
-        "type": "高中课堂"
-      },
-      "style": {
-        "type": "rect"
-      },
+      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm-coder/a/main/py/zhjy.py",
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
@@ -768,6 +736,11 @@
       "name": "的",
       "type": 1,
       "url": "https://bfq.txnp.cn/excessive?url="
+    },
+    {
+      "name": "韵",
+      "type": 1,
+      "url": "https://yunhai.bypbwxx.top/api/index?parsesId=2&appid=10000&videoUrl="
     },
     {
       "name": "妈",
