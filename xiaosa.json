@@ -618,20 +618,26 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
-      "key": "搬运",
-      "name": "搬运 • 4K",
-      "type": 3,
-      "api": "csp_BanYunDao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 60,
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
-    },
-    {
       "key": "港湾",
       "name": "港湾 • 4K",
       "type": 3,
       "api": "csp_DianYingG",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://www.dyg123.net",
+          "https://www.dyg123.cc"
+        ]
+      },
+      "timeout": 60,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
+    },
+    {
+      "key": "搬运",
+      "name": "搬运 • 4K",
+      "type": 3,
+      "api": "csp_BanYunDao",
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
@@ -863,10 +869,21 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
+      "key": "微微动漫",
+      "name": "微微 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeVivy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
       "api": "csp_AnimeXifan",
+      "searchable": 1,
+      "quickSearch": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
@@ -874,6 +891,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
+      "searchable": 1,
+      "quickSearch": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
@@ -881,6 +900,8 @@
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
+      "searchable": 1,
+      "quickSearch": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
@@ -888,6 +909,8 @@
       "name": "花子 • 动漫",
       "type": 3,
       "api": "csp_AnimeHuazi",
+      "searchable": 1,
+      "quickSearch": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
@@ -895,6 +918,8 @@
       "name": "漫国 • 动漫",
       "type": 3,
       "api": "csp_AnimeGHG",
+      "searchable": 1,
+      "quickSearch": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
@@ -928,16 +953,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://xunlei8.me",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
-    },
-    {
-      "key": "电影港",
-      "name": "电影港 • 磁力",
-      "type": 3,
-      "api": "csp_DianYingG",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/xiaosa.jar"
     },
     {
