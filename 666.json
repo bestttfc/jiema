@@ -1189,6 +1189,16 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
+      "key": "py_b551f68e",
+      "name": "🍎红果短剧显季",
+      "type": 3,
+      "api": "https://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E2%91%A0.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "",
+      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
       "key": "py_4f4402ee",
       "name": "🍎红果短剧①",
       "type": 3,
@@ -1199,18 +1209,8 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "py_b551f68e",
-      "name": "🍎红果短剧②",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E2%91%A0.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
       "key": "hongguo_sdk_jar",
-      "name": "🍎红果短剧③",
+      "name": "🍎红果短剧②",
       "type": 3,
       "api": "csp_HongGuo",
       "searchable": 1,
