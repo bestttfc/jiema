@@ -117,13 +117,6 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
     },
     {
-      "key": "mqxh_py",
-      "name": "小幕视频",
-      "type": 3,
-      "api": "https://gh-proxy.org/raw.githubusercontent.com/ssm123-coder/a/main/py/mqxh.py",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/macha.jar"
-    },
-    {
       "key": "zhuiying_py",
       "name": "小追视频",
       "type": 3,
@@ -736,6 +729,11 @@
       "name": "的",
       "type": 1,
       "url": "https://bfq.txnp.cn/excessive?url="
+    },
+    {
+      "name": "风",
+      "type": 1,
+      "url": "http://jiexi.fc8001.top/13813835775.php?url="
     },
     {
       "name": "韵",
