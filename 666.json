@@ -1189,20 +1189,10 @@
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
     },
     {
-      "key": "py_b551f68e",
-      "name": "🍎红果短剧显季",
-      "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E2%91%A0.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": "",
-      "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
-    },
-    {
-      "key": "py_4f4402ee",
+      "key": "py_dab2efe9",
       "name": "🍎红果短剧①",
       "type": 3,
-      "api": "https://movie.66608880.xyz/tvbox/py/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E2%91%A1.py",
+      "api": "https://movie.66608880.xyz/tvbox/py/%E8%87%AA%E5%88%B6%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py?v=local3",
       "searchable": 1,
       "quickSearch": 1,
       "ext": "",
@@ -1221,6 +1211,22 @@
         "cache_mb": 512
       },
       "jar": "https://gh-proxy.org/https://raw.githubusercontent.com/bestttfc/jiema/main/666.jar"
+    },
+    {
+      "key": "HonHon",
+      "name": "🍅┆红红┆短剧",
+      "type": 3,
+      "api": "csp_HonHon",
+      "searchable": 1,
+      "quickSearch": 1,
+      "genre": "shortdrama",
+      "filterable": 1,
+      "changeable": 0,
+      "jar": "https://movie.66608880.xyz/tvbox/pkg/%E4%B8%89%E5%90%88%E4%B8%80%E6%96%B0%E7%89%88%28sun%2Beasy%2Bwmz%29/jar/moyu_live_d0f1cc35p.jar",
+      "ext": {
+        "host": "https://honhon.wya6.com",
+        "quality": "1080p"
+      }
     },
     {
       "key": "七猫短剧",
